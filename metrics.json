@@ -1,13 +1,13 @@
 {
-  "total_posts": 251,
+  "total_posts": 252,
   "posts_today": 1,
-  "last_post_date": "2026-11-27",
+  "last_post_date": "2026-11-29",
   "formats_used": {
     "case_study": 10,
     "deep_dive": 5,
     "lessons": 10,
     "digest": 113,
-    "lessons_learned": 10,
+    "lessons_learned": 11,
     "technical_deep_dives": 15,
     "industry_predictions": 28,
     "career_advice": 29,
@@ -33,7 +33,7 @@
     "www.mend.io": 2,
     "unit42.paloaltonetworks.com": 7,
     "www.hashicorp.com": 19,
-    "growth_plan": 122,
+    "growth_plan": 123,
     "snyk.io": 9,
     "netflixtechblog.medium.com": 8,
     "about.gitlab.com": 35,
@@ -306,14 +306,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-03-18",
-      "time": "2026-03-18T13:03:16.953352+00:00",
-      "format": "career_advice",
-      "sources": [
-        "growth_plan"
-      ]
-    },
     {
       "date": "2026-03-19",
       "time": "2026-03-19T07:41:32.824521+00:00",
@@ -1171,13 +1163,21 @@
       "sources": [
         "growth_plan"
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "time": "2026-11-29T11:45:57.218991+00:00",
+      "format": "lessons_learned",
+      "sources": [
+        "growth_plan"
+      ]
     }
   ],
-  "posts_created": 224,
-  "last_post_content": "After analyzing 5 years of DevOps data, here's the truth about why every developer should learn operations:\n\nKey insights on why every developer should learn operations:\n\n\u2022 Career milestone or challenge context\n\u2022 3-5 specific strategies that work\n\u2022 Common mistakes to avoid\n\u2022 Resources for getting started\n\nQuestions about transitioning to DevOps? Share them in the comments!\n\n#automation #devops #scalability #finops #microservices",
-  "last_post_format": "career_advice",
+  "posts_created": 225,
+  "last_post_content": "Production incidents reveal patterns worth studying. Pay attention to this.\n\nMany thought the incident that changed how organizations think about reliability was overhyped. The evidence says otherwise.\n\nKey insights on the incident that changed how organizations think about reliability:\n\n\u2022 Set the scene - what went wrong\n\u2022 The immediate impact and consequences\n\u2022 Root cause analysis\n\u2022 The implementation that fixed it\n\nHave you experienced something similar? Share your story in the comments.\n\n#finops #devops #automation #sre #cloudengineering",
+  "last_post_format": "lessons_learned",
   "last_post_sources": [
     "growth_plan"
   ],
-  "last_post_timestamp": "2026-11-27T11:59:33.653842+00:00"
+  "last_post_timestamp": "2026-11-29T11:45:57.219979+00:00"
 }
