@@ -1,13 +1,13 @@
 {
-  "total_posts": 252,
+  "total_posts": 253,
   "posts_today": 1,
-  "last_post_date": "2026-11-29",
+  "last_post_date": "2026-12-01",
   "formats_used": {
     "case_study": 10,
     "deep_dive": 5,
     "lessons": 10,
     "digest": 113,
-    "lessons_learned": 11,
+    "lessons_learned": 12,
     "technical_deep_dives": 15,
     "industry_predictions": 28,
     "career_advice": 29,
@@ -33,7 +33,7 @@
     "www.mend.io": 2,
     "unit42.paloaltonetworks.com": 7,
     "www.hashicorp.com": 19,
-    "growth_plan": 123,
+    "growth_plan": 124,
     "snyk.io": 9,
     "netflixtechblog.medium.com": 8,
     "about.gitlab.com": 35,
@@ -306,14 +306,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-03-19",
-      "time": "2026-03-19T07:41:32.824521+00:00",
-      "format": "industry_predictions",
-      "sources": [
-        "growth_plan"
-      ]
-    },
     {
       "date": "2026-03-19",
       "time": "2026-03-19T12:57:57.514020+00:00",
@@ -1171,13 +1163,21 @@
       "sources": [
         "growth_plan"
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "time": "2026-12-01T20:47:14.329612+00:00",
+      "format": "lessons_learned",
+      "sources": [
+        "growth_plan"
+      ]
     }
   ],
-  "posts_created": 225,
-  "last_post_content": "Production incidents reveal patterns worth studying. Pay attention to this.\n\nMany thought the incident that changed how organizations think about reliability was overhyped. The evidence says otherwise.\n\nKey insights on the incident that changed how organizations think about reliability:\n\n\u2022 Set the scene - what went wrong\n\u2022 The immediate impact and consequences\n\u2022 Root cause analysis\n\u2022 The implementation that fixed it\n\nHave you experienced something similar? Share your story in the comments.\n\n#finops #devops #automation #sre #cloudengineering",
+  "posts_created": 226,
+  "last_post_content": "Unpopular opinion: how teams reduce deployment time from 4 hours to 4 minutes matters more than most realize.\n\nKey insights on how teams reduce deployment time from 4 hours to 4 minutes:\n\n\u2022 Set the scene - what went wrong\n\u2022 The immediate impact and consequences\n\u2022 Root cause analysis\n\u2022 The implementation that fixed it\n\nWhat would you have done differently in this situation?\n\n#genai #sre #automation #githubactions #jenkins",
   "last_post_format": "lessons_learned",
   "last_post_sources": [
     "growth_plan"
   ],
-  "last_post_timestamp": "2026-11-29T11:45:57.219979+00:00"
+  "last_post_timestamp": "2026-12-01T20:47:14.330515+00:00"
 }
