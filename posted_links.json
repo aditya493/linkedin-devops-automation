@@ -54,6 +54,7 @@
     "https://aws.amazon.com/blogs/mt/automate-ci-cd-troubleshooting-with-aws-devops-agent-and-github/",
     "https://aws.amazon.com/blogs/mt/automate-rca-across-servicenow-dynatrace-and-slack-with-aws-devops-agent/",
     "https://aws.amazon.com/blogs/mt/autonomous-root-cause-analysis-for-aws-systems-manager-patch-failures-using-aws-devops-agent/",
+    "https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/",
     "https://aws.amazon.com/blogs/mt/best-practices-for-writing-aws-devops-agent-skills/",
     "https://aws.amazon.com/blogs/mt/build-bespoke-operational-workflows-with-aws-devops-agent-custom-sre-agents/",
     "https://aws.amazon.com/blogs/mt/cross-region-aws-privatelink-monitoring-with-amazon-cloudwatch-network-synthetic-monitor/",
@@ -307,6 +308,10 @@
     "https://www.cncf.io/blog/2026/10/01/kubecon-cloudnativecon-north-america-2026-build-your-application-developer-journey/",
     "https://www.cncf.io/blog/2026/10/01/kubecon-cloudnativecon-north-america-2026-build-your-infrastructure-engineer-journey/",
     "https://www.cncf.io/blog/2026/10/01/kubecon-cloudnativecon-north-america-2026-build-your-sre-journey/",
+    "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/",
+    "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/",
+    "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/",
+    "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/",
     "https://www.crowdstrike.com/en-us/blog/ai-tool-poisoning/",
     "https://www.crowdstrike.com/en-us/blog/architecture-of-agentic-defense-inside-the-falcon-platform/",
     "https://www.crowdstrike.com/en-us/blog/built-for-scale-powered-by-ai-innovation-driving-falcon-exposure-management/",
@@ -477,6 +482,7 @@
     "https://www.infoq.com/news/2026/10/istio-1-31-agentgateway/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "https://www.infoq.com/news/2026/10/open-source-ai-security/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "https://www.infoq.com/news/2026/11/culture-kubernetes-bank/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "https://www.infoq.com/podcasts/2025-year-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "https://www.infoq.com/podcasts/ai-driven-development/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "https://www.infoq.com/podcasts/code-leadership-balance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -576,10 +582,16 @@
       "13ea0b76cb25": "2026-11-26T05:01:05.005918+00:00",
       "3ee4daa68d99": "2026-11-27T11:59:33.652048+00:00",
       "77584550fd53": "2026-11-29T11:45:57.217739+00:00",
-      "0b23127522d4": "2026-12-01T20:47:14.328621+00:00"
+      "0b23127522d4": "2026-12-01T20:47:14.328621+00:00",
+      "9a5e2a805066": "2026-12-04T04:07:04.744756+00:00",
+      "b6a2e971a2f5": "2026-12-04T04:07:04.744794+00:00",
+      "8417b884b68a": "2026-12-04T04:07:04.744822+00:00",
+      "1e9faa648055": "2026-12-04T04:07:04.744846+00:00",
+      "07c15530cbbe": "2026-12-04T04:07:04.744869+00:00",
+      "645f90a6279e": "2026-12-04T04:07:04.744892+00:00"
     },
-    "last_post_id": "urn:li:share:7533632825791508480",
-    "last_posted_at_utc": "2026-12-01T20:47:14.328658+00:00",
-    "last_format": "lessons_learned"
+    "last_post_id": "urn:li:share:7534468290430230529",
+    "last_posted_at_utc": "2026-12-04T04:07:04.744902+00:00",
+    "last_format": "digest"
   }
 }

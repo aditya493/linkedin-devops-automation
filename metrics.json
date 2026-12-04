@@ -1,12 +1,12 @@
 {
-  "total_posts": 253,
+  "total_posts": 254,
   "posts_today": 1,
-  "last_post_date": "2026-12-01",
+  "last_post_date": "2026-12-04",
   "formats_used": {
     "case_study": 10,
     "deep_dive": 5,
     "lessons": 10,
-    "digest": 113,
+    "digest": 114,
     "lessons_learned": 12,
     "technical_deep_dives": 15,
     "industry_predictions": 28,
@@ -15,7 +15,7 @@
     "ai_and_automation": 16
   },
   "sources_used": {
-    "www.infoq.com": 139,
+    "www.infoq.com": 140,
     "kubernetes.io": 30,
     "www.docker.com": 24,
     "krebsonsecurity.com": 6,
@@ -26,8 +26,8 @@
     "blog.checkpoint.com": 25,
     "www.crowdstrike.com": 20,
     "blog.qualys.com": 4,
-    "aws.amazon.com": 33,
-    "www.cncf.io": 53,
+    "aws.amazon.com": 34,
+    "www.cncf.io": 57,
     "blog.rapid7.com": 23,
     "feeds.feedburner.com": 8,
     "www.mend.io": 2,
@@ -306,14 +306,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-03-19",
-      "time": "2026-03-19T12:57:57.514020+00:00",
-      "format": "industry_predictions",
-      "sources": [
-        "growth_plan"
-      ]
-    },
     {
       "date": "2026-03-22",
       "time": "2026-03-22T11:50:33.400792+00:00",
@@ -1171,13 +1163,28 @@
       "sources": [
         "growth_plan"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "time": "2026-12-04T04:07:04.746170+00:00",
+      "format": "digest",
+      "sources": [
+        "aws.amazon.com",
+        "www.cncf.io",
+        "www.infoq.com",
+        "www.cncf.io",
+        "www.cncf.io",
+        "www.cncf.io"
+      ]
     }
   ],
-  "posts_created": 226,
-  "last_post_content": "Unpopular opinion: how teams reduce deployment time from 4 hours to 4 minutes matters more than most realize.\n\nKey insights on how teams reduce deployment time from 4 hours to 4 minutes:\n\n\u2022 Set the scene - what went wrong\n\u2022 The immediate impact and consequences\n\u2022 Root cause analysis\n\u2022 The implementation that fixed it\n\nWhat would you have done differently in this situation?\n\n#genai #sre #automation #githubactions #jenkins",
-  "last_post_format": "lessons_learned",
+  "posts_created": 227,
+  "last_post_content": "\ud83d\udd12 Security, scale, and innovation: the highlights.\nIndustry leaders optimize tech stacks and debunk myths in the DevOps trenches. Here\u2019s what matters.\n\n\ud83d\udccc SIGNAL VS NOISE:\n\n1\ufe0f\u20e3 AWS OPS AGENT: THE NEXT EVOLUTION OF AWS DEVOPS AGENT\n\nMove from reactive to proactive operations&nbsp; We\u2019re seeing a fundamental shift in how teams operate production environments.\n\n\ud83d\udca1 KEY INSIGHT: Serverless computing changes the operational model and requires a corresponding shift in observability approach\n\ud83d\udd17 Read more: https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/\n\n2\ufe0f\u20e3 BUILDING SECURE AI AGENT INFRASTRUCTURE WITH OPENSHELL\n\nA rich AI ecosystem needs more than powerful models and agents. It needs a shared foundation where developers can build the security, infrastructure, and operational tools that...\n\n\ud83d\udca1 KEY INSIGHT: Integrated security practices deliver more consistent protection than perimeter-only approaches\n\ud83d\udd17 Read more: https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/\n\n3\ufe0f\u20e3 DIGITALOCEAN MICROVMS SIMPLIFY AGENTIC WORKFLOWS WITH ISOLATED, RESUMABLE VIRTUAL MACHINES\n\nDigitalOcean MicroVMs, now generally available, provide fast, isolated, on-demand virtual machines designed for AI agents, coding platforms, and other workloads requiring...\n\n\ud83d\udca1 KEY INSIGHT: AI-assisted tooling can reduce toil and improve consistency in structured, well-defined workflows\n\ud83d\udd17 Read more: https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\n\n\ud83d\udcac WHAT WOULD YOU PRIORITIZE FIRST?\n\n#CloudNative #DevSecOps #Observability #Platform #Infra #Kubernetes #DevOps\n\n\u2753 WHICH SIGNAL WILL SHAPE YOUR ROADMAP?",
+  "last_post_format": "digest",
   "last_post_sources": [
-    "growth_plan"
+    "www.cncf.io",
+    "www.infoq.com",
+    "aws.amazon.com"
   ],
-  "last_post_timestamp": "2026-12-01T20:47:14.330515+00:00"
+  "last_post_timestamp": "2026-12-04T04:07:04.747464+00:00"
 }
