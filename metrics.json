@@ -1,7 +1,7 @@
 {
-  "total_posts": 254,
+  "total_posts": 255,
   "posts_today": 1,
-  "last_post_date": "2026-12-04",
+  "last_post_date": "2026-12-05",
   "formats_used": {
     "case_study": 10,
     "deep_dive": 5,
@@ -11,7 +11,7 @@
     "technical_deep_dives": 15,
     "industry_predictions": 28,
     "career_advice": 29,
-    "controversial_takes": 15,
+    "controversial_takes": 16,
     "ai_and_automation": 16
   },
   "sources_used": {
@@ -33,7 +33,7 @@
     "www.mend.io": 2,
     "unit42.paloaltonetworks.com": 7,
     "www.hashicorp.com": 19,
-    "growth_plan": 124,
+    "growth_plan": 125,
     "snyk.io": 9,
     "netflixtechblog.medium.com": 8,
     "about.gitlab.com": 35,
@@ -306,14 +306,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-03-22",
-      "time": "2026-03-22T11:50:33.400792+00:00",
-      "format": "career_advice",
-      "sources": [
-        "growth_plan"
-      ]
-    },
     {
       "date": "2026-03-23",
       "time": "2026-03-23T05:00:44.758292+00:00",
@@ -1176,15 +1168,21 @@
         "www.cncf.io",
         "www.cncf.io"
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "2026-12-05T11:46:00.109764+00:00",
+      "format": "controversial_takes",
+      "sources": [
+        "growth_plan"
+      ]
     }
   ],
-  "posts_created": 227,
-  "last_post_content": "\ud83d\udd12 Security, scale, and innovation: the highlights.\nIndustry leaders optimize tech stacks and debunk myths in the DevOps trenches. Here\u2019s what matters.\n\n\ud83d\udccc SIGNAL VS NOISE:\n\n1\ufe0f\u20e3 AWS OPS AGENT: THE NEXT EVOLUTION OF AWS DEVOPS AGENT\n\nMove from reactive to proactive operations&nbsp; We\u2019re seeing a fundamental shift in how teams operate production environments.\n\n\ud83d\udca1 KEY INSIGHT: Serverless computing changes the operational model and requires a corresponding shift in observability approach\n\ud83d\udd17 Read more: https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/\n\n2\ufe0f\u20e3 BUILDING SECURE AI AGENT INFRASTRUCTURE WITH OPENSHELL\n\nA rich AI ecosystem needs more than powerful models and agents. It needs a shared foundation where developers can build the security, infrastructure, and operational tools that...\n\n\ud83d\udca1 KEY INSIGHT: Integrated security practices deliver more consistent protection than perimeter-only approaches\n\ud83d\udd17 Read more: https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/\n\n3\ufe0f\u20e3 DIGITALOCEAN MICROVMS SIMPLIFY AGENTIC WORKFLOWS WITH ISOLATED, RESUMABLE VIRTUAL MACHINES\n\nDigitalOcean MicroVMs, now generally available, provide fast, isolated, on-demand virtual machines designed for AI agents, coding platforms, and other workloads requiring...\n\n\ud83d\udca1 KEY INSIGHT: AI-assisted tooling can reduce toil and improve consistency in structured, well-defined workflows\n\ud83d\udd17 Read more: https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\n\n\ud83d\udcac WHAT WOULD YOU PRIORITIZE FIRST?\n\n#CloudNative #DevSecOps #Observability #Platform #Infra #Kubernetes #DevOps\n\n\u2753 WHICH SIGNAL WILL SHAPE YOUR ROADMAP?",
-  "last_post_format": "digest",
+  "posts_created": 228,
+  "last_post_content": "Everyone talks about why finops is the most underrated skill in 2026, but nobody mentions this:\n\nKey insights on why finops is the most underrated skill in 2026:\n\n\u2022 Bold statement that challenges conventional wisdom\n\u2022 3 supporting arguments with real examples\n\u2022 Acknowledge the counterargument\n\u2022 Personal story illustrating the point\n\nAgree or disagree? Share your perspective in the comments.\n\n#scalability #automation #microservices #cloudengineering #infrastructure",
+  "last_post_format": "controversial_takes",
   "last_post_sources": [
-    "www.cncf.io",
-    "www.infoq.com",
-    "aws.amazon.com"
+    "growth_plan"
   ],
-  "last_post_timestamp": "2026-12-04T04:07:04.747464+00:00"
+  "last_post_timestamp": "2026-12-05T11:46:00.111216+00:00"
 }
