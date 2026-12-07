@@ -1,13 +1,13 @@
 {
-  "total_posts": 255,
+  "total_posts": 256,
   "posts_today": 1,
-  "last_post_date": "2026-12-05",
+  "last_post_date": "2026-12-07",
   "formats_used": {
     "case_study": 10,
     "deep_dive": 5,
     "lessons": 10,
     "digest": 114,
-    "lessons_learned": 12,
+    "lessons_learned": 13,
     "technical_deep_dives": 15,
     "industry_predictions": 28,
     "career_advice": 29,
@@ -33,7 +33,7 @@
     "www.mend.io": 2,
     "unit42.paloaltonetworks.com": 7,
     "www.hashicorp.com": 19,
-    "growth_plan": 125,
+    "growth_plan": 126,
     "snyk.io": 9,
     "netflixtechblog.medium.com": 8,
     "about.gitlab.com": 35,
@@ -306,14 +306,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-03-23",
-      "time": "2026-03-23T05:00:44.758292+00:00",
-      "format": "career_advice",
-      "sources": [
-        "growth_plan"
-      ]
-    },
     {
       "date": "2026-03-24",
       "time": "2026-03-24T07:48:31.019801+00:00",
@@ -1176,13 +1168,21 @@
       "sources": [
         "growth_plan"
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "time": "2026-12-07T13:03:28.151536+00:00",
+      "format": "lessons_learned",
+      "sources": [
+        "growth_plan"
+      ]
     }
   ],
-  "posts_created": 228,
-  "last_post_content": "Everyone talks about why finops is the most underrated skill in 2026, but nobody mentions this:\n\nKey insights on why finops is the most underrated skill in 2026:\n\n\u2022 Bold statement that challenges conventional wisdom\n\u2022 3 supporting arguments with real examples\n\u2022 Acknowledge the counterargument\n\u2022 Personal story illustrating the point\n\nAgree or disagree? Share your perspective in the comments.\n\n#scalability #automation #microservices #cloudengineering #infrastructure",
-  "last_post_format": "controversial_takes",
+  "posts_created": 229,
+  "last_post_content": "Many thought how teams reduce deployment time from 4 hours to 4 minutes was overhyped. The evidence says otherwise.\n\nKey insights on how teams reduce deployment time from 4 hours to 4 minutes:\n\n\u2022 Set the scene - what went wrong\n\u2022 The immediate impact and consequences\n\u2022 Root cause analysis\n\u2022 The implementation that fixed it\n\nWhat lessons have you learned from production incidents? Let's learn together.\n\n#jenkins #automation #genai #githubactions #techin2026",
+  "last_post_format": "lessons_learned",
   "last_post_sources": [
     "growth_plan"
   ],
-  "last_post_timestamp": "2026-12-05T11:46:00.111216+00:00"
+  "last_post_timestamp": "2026-12-07T13:03:28.152559+00:00"
 }
