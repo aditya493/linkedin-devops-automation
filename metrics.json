@@ -1,12 +1,12 @@
 {
-  "total_posts": 256,
+  "total_posts": 257,
   "posts_today": 1,
-  "last_post_date": "2026-12-07",
+  "last_post_date": "2026-12-09",
   "formats_used": {
     "case_study": 10,
     "deep_dive": 5,
     "lessons": 10,
-    "digest": 114,
+    "digest": 115,
     "lessons_learned": 13,
     "technical_deep_dives": 15,
     "industry_predictions": 28,
@@ -18,17 +18,17 @@
     "www.infoq.com": 140,
     "kubernetes.io": 30,
     "www.docker.com": 24,
-    "krebsonsecurity.com": 6,
+    "krebsonsecurity.com": 7,
     "blog.pagerduty.com": 1,
-    "blog.newrelic.com": 9,
+    "blog.newrelic.com": 10,
     "engineering.fb.com": 9,
     "blog.google": 5,
-    "blog.checkpoint.com": 25,
+    "blog.checkpoint.com": 26,
     "www.crowdstrike.com": 20,
     "blog.qualys.com": 4,
     "aws.amazon.com": 34,
     "www.cncf.io": 57,
-    "blog.rapid7.com": 23,
+    "blog.rapid7.com": 25,
     "feeds.feedburner.com": 8,
     "www.mend.io": 2,
     "unit42.paloaltonetworks.com": 7,
@@ -38,7 +38,7 @@
     "netflixtechblog.medium.com": 8,
     "about.gitlab.com": 35,
     "martinfowler.com": 9,
-    "www.aquasec.com": 2,
+    "www.aquasec.com": 3,
     "azure.microsoft.com": 12,
     "www.sonarsource.com": 5,
     "blog.gitguardian.com": 6,
@@ -306,14 +306,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-03-24",
-      "time": "2026-03-24T07:48:31.019801+00:00",
-      "format": "ai_and_automation",
-      "sources": [
-        "growth_plan"
-      ]
-    },
     {
       "date": "2026-03-25",
       "time": "2026-03-25T07:48:32.199781+00:00",
@@ -1176,13 +1168,30 @@
       "sources": [
         "growth_plan"
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "2026-12-09T16:21:53.991516+00:00",
+      "format": "digest",
+      "sources": [
+        "blog.checkpoint.com",
+        "blog.rapid7.com",
+        "krebsonsecurity.com",
+        "blog.rapid7.com",
+        "blog.newrelic.com",
+        "www.aquasec.com"
+      ]
     }
   ],
-  "posts_created": 229,
-  "last_post_content": "Many thought how teams reduce deployment time from 4 hours to 4 minutes was overhyped. The evidence says otherwise.\n\nKey insights on how teams reduce deployment time from 4 hours to 4 minutes:\n\n\u2022 Set the scene - what went wrong\n\u2022 The immediate impact and consequences\n\u2022 Root cause analysis\n\u2022 The implementation that fixed it\n\nWhat lessons have you learned from production incidents? Let's learn together.\n\n#jenkins #automation #genai #githubactions #techin2026",
-  "last_post_format": "lessons_learned",
+  "posts_created": 230,
+  "last_post_content": "\ud83e\udde9 Architecture patterns for scale and resilience.\nStrategic thinkers track what moves the reliability needle. Here\u2019s the latest.\n\n\ud83d\udccc ARCHITECTURE PATTERNS:\n\n1\ufe0f\u20e3 WHEN THE CLOUD CHANGES BY THE MINUTE, SHOULDN\u2019T YOUR SECURITY POLICY TOO?\n\n...\nStatic Controls Create Risk in Environments Built to Change Cloud capabilities set organizations up for success in the long term by being able to evolve and adapt without requiring security teams to manually perform every step behind the scenes. Workloads can rise and fall, applications can expand into new regions or accounts, teams can adopt new services and connect new APIs \u2014 all without req\n\n\ud83d\udca1 KEY INSIGHT: Deliberate cloud architecture decisions prevent cost escalation and operational complexity\n\ud83d\udd17 Read more: https://blog.checkpoint.com/security/when-the-cloud-changes-by-the-minute-shouldnt-your-security-policy-too/\n\n2\ufe0f\u20e3 NEMESIIS (CVE-2026-142748): CRITICAL UNAUTHENTICATED REMOTE CODE EXECUTION IN MICROSOFT .NET FRAMEWORK\n\nOverview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 , a critical code injection vulnerability affecting ASP.NET on Microsoft .\n\n\ud83d\udca1 KEY INSIGHT: Automated vulnerability scanning in CI/CD reduces the window of exposure for known vulnerabilities\n\ud83d\udd17 Read more: https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework\n\n3\ufe0f\u20e3 MICROSOFT PATCHES 1,300+ FLAWS, WARNS OF EXCHANGE ZERO-DAY\n\nMicrosoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond.\n\n\ud83d\udca1 KEY INSIGHT: Automated deployment pipelines enable both speed and reliability without requiring a trade-off between them\n\ud83d\udd17 Read more: https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/\n\n\ud83d\udcac WHAT WOULD YOU PRIORITIZE FIRST?\n\n#CloudNative #DevSecOps #Observability #Platform #Infra #Kubernetes #DevOps\n\n\u2753 WHICH TREND RESONATES MOST WITH YOUR TEAM?",
+  "last_post_format": "digest",
   "last_post_sources": [
-    "growth_plan"
+    "www.aquasec.com",
+    "blog.rapid7.com",
+    "blog.newrelic.com",
+    "blog.checkpoint.com",
+    "krebsonsecurity.com"
   ],
-  "last_post_timestamp": "2026-12-07T13:03:28.152559+00:00"
+  "last_post_timestamp": "2026-12-09T16:21:53.992780+00:00"
 }

@@ -105,6 +105,7 @@
     "https://blog.checkpoint.com/research/voidlink-the-cloud-native-malware-framework-weaponizing-linux-infrastructure/",
     "https://blog.checkpoint.com/securing-user-and-access/clickfix-the-attack-that-turns-users-into-their-own-attackers/",
     "https://blog.checkpoint.com/security/http2shell-the-brotli-vulnerability-that-extends-beyond-node-js/",
+    "https://blog.checkpoint.com/security/when-the-cloud-changes-by-the-minute-shouldnt-your-security-policy-too/",
     "https://blog.checkpoint.com/security/why-exposure-management-is-becoming-a-security-imperative/",
     "https://blog.cloudflare.com/acme-path-vulnerability/",
     "https://blog.cloudflare.com/astro-joins-cloudflare/",
@@ -181,6 +182,7 @@
     "https://krebsonsecurity.com/2026/01/patch-tuesday-january-2026-edition/",
     "https://krebsonsecurity.com/2026/01/the-kimwolf-botnet-is-stalking-your-local-network/",
     "https://krebsonsecurity.com/2026/01/who-operates-the-badbox-2-0-botnet/",
+    "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
     "https://kubernetes.io/blog/2025/12/17/kubernetes-v1-35-release/",
     "https://kubernetes.io/blog/2025/12/18/kubernetes-v1-35-job-managedby-for-jobs-goes-ga/",
     "https://kubernetes.io/blog/2025/12/19/kubernetes-v1-35-in-place-pod-resize-ga/",
@@ -228,6 +230,7 @@
     "https://netflixtechblog.medium.com/towards-generalizable-and-efficient-large-scale-generative-recommenders-a7db648aa257?source=rss-c3aeaf49d8a4------2",
     "https://newrelic.com/blog/ai/new-relic-ai-impact-report-2026",
     "https://newrelic.com/blog/dem/observability-for-chatgpt-apps-in-the-age-of-agentic-ai",
+    "https://newrelic.com/blog/infrastructure-monitoring/infrastructure-360-generally-available",
     "https://newrelic.com/blog/infrastructure-monitoring/network-observability-for-engineers-01",
     "https://newrelic.com/blog/infrastructure-monitoring/network-observability-for-engineers-03",
     "https://newrelic.com/blog/infrastructure-monitoring/optimize-databricks-full-visibility-with-new-relic",
@@ -256,6 +259,7 @@
     "https://uptimerobot.com/blog/website-maintenance-guide/",
     "https://www.aquasec.com/blog/cloud-threat-detection-and-the-growing-role-of-secops/",
     "https://www.aquasec.com/blog/http2shell-vulnerability-how-should-security-teams-assess-and-reduce-exposure/",
+    "https://www.aquasec.com/blog/post-quantum-cryptography-how-do-you-know-where-your-cloud-workloads-are-exposed/",
     "https://www.cncf.io/announcements/2025/12/17/cncf-welcomes-12-new-silver-members-emphasizing-a-growing-need-for-observability-and-automation/",
     "https://www.cncf.io/announcements/2026/01/07/viettel-joins-the-cloud-native-computing-foundation-as-a-gold-member/",
     "https://www.cncf.io/announcements/2026/01/14/cloud-native-computing-foundation-announces-dragonflys-graduation/",
@@ -540,8 +544,10 @@
     "https://www.rapid7.com/blog/post/dr-microsoft-defender-to-tangible-security-outcomes-with-rapid7-mdr",
     "https://www.rapid7.com/blog/post/dr-siem-moving-toward-unified-security-operations-rapid7-named-idc-marketscape-major-player",
     "https://www.rapid7.com/blog/post/em-eol-cisco-kenna-new-measured-path-into-exposure-management",
+    "https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026",
     "https://www.rapid7.com/blog/post/em-patch-tuesday-january-2026",
     "https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter",
+    "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
     "https://www.rapid7.com/blog/post/it-2026-cybersecurity-predictions-wrong-or-right",
     "https://www.rapid7.com/blog/post/it-experts-video-series-ai-compliance-force-new-security-operating-models",
     "https://www.rapid7.com/blog/post/it-icymi-rapid7-experts-on-experts-season-one-roundup",
@@ -589,10 +595,16 @@
       "1e9faa648055": "2026-12-04T04:07:04.744846+00:00",
       "07c15530cbbe": "2026-12-04T04:07:04.744869+00:00",
       "645f90a6279e": "2026-12-04T04:07:04.744892+00:00",
-      "65b780ddd913": "2026-12-05T11:46:00.108180+00:00"
+      "65b780ddd913": "2026-12-05T11:46:00.108180+00:00",
+      "42a690752cc1": "2026-12-09T16:21:53.990012+00:00",
+      "2e42ad4d3159": "2026-12-09T16:21:53.990057+00:00",
+      "4e26a75ab711": "2026-12-09T16:21:53.990078+00:00",
+      "08621f37c86a": "2026-12-09T16:21:53.990106+00:00",
+      "8db3076bf4bd": "2026-12-09T16:21:53.990141+00:00",
+      "067a7d8fa4f0": "2026-12-09T16:21:53.990173+00:00"
     },
-    "last_post_id": "urn:li:share:7535690442412072960",
-    "last_posted_at_utc": "2026-12-07T13:03:28.150472+00:00",
-    "last_format": "lessons_learned"
+    "last_post_id": "urn:li:share:7536465154717208576",
+    "last_posted_at_utc": "2026-12-09T16:21:53.990192+00:00",
+    "last_format": "digest"
   }
 }
