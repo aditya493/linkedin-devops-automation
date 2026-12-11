@@ -57,6 +57,7 @@
     "https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/",
     "https://aws.amazon.com/blogs/mt/best-practices-for-writing-aws-devops-agent-skills/",
     "https://aws.amazon.com/blogs/mt/build-bespoke-operational-workflows-with-aws-devops-agent-custom-sre-agents/",
+    "https://aws.amazon.com/blogs/mt/building-observability-and-operations-for-humans-and-agents-alike/",
     "https://aws.amazon.com/blogs/mt/cross-region-aws-privatelink-monitoring-with-amazon-cloudwatch-network-synthetic-monitor/",
     "https://aws.amazon.com/blogs/mt/deploying-custom-terraform-to-lza-managed-accounts-with-aft/",
     "https://aws.amazon.com/blogs/mt/embracing-observability-for-the-ai-era-at-reinvent-2026/",
@@ -104,6 +105,7 @@
     "https://blog.checkpoint.com/research/voidlink-signals-the-start-of-a-new-era-in-ai-generated-malware/",
     "https://blog.checkpoint.com/research/voidlink-the-cloud-native-malware-framework-weaponizing-linux-infrastructure/",
     "https://blog.checkpoint.com/securing-user-and-access/clickfix-the-attack-that-turns-users-into-their-own-attackers/",
+    "https://blog.checkpoint.com/security/check-point-research-observed-mass-exploitation-attempts-of-nemesiis-cve-2026-142748/",
     "https://blog.checkpoint.com/security/http2shell-the-brotli-vulnerability-that-extends-beyond-node-js/",
     "https://blog.checkpoint.com/security/when-the-cloud-changes-by-the-minute-shouldnt-your-security-policy-too/",
     "https://blog.checkpoint.com/security/why-exposure-management-is-becoming-a-security-imperative/",
@@ -167,7 +169,10 @@
     "https://grafana.com/blog/how-to-measure-and-improve-instrumentation-quality-for-better-full-stack-observability/",
     "https://grafana.com/blog/how-to-scale-access-control-in-grafana-cloud/",
     "https://grafana.com/blog/how-to-scale-alloy-as-a-central-telemetry-gateway-capacity-planning-load-testing-and-production-lessons/",
+    "https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/",
+    "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
     "https://grafana.com/blog/introducing-secrets-management-for-grafana-cloud-k6/",
+    "https://grafana.com/blog/jp-panasonic-connect-selects-grafana-cloud-as-the-unified-observability-platform/",
     "https://grafana.com/blog/k6-2-0-release/",
     "https://grafana.com/blog/knowledge-graph-as-context-for-llms-demonstrating-decisive-rca-and-faster-production-performance/",
     "https://grafana.com/blog/o11y-bench-open-benchmark-for-observability-agents/",
@@ -557,6 +562,7 @@
     "https://www.rapid7.com/blog/post/pt-metasploit-wrap-up-01-16-2025",
     "https://www.rapid7.com/blog/post/pt-metasploit-wrap-up-01-23-2026",
     "https://www.rapid7.com/blog/post/pt-weekly-metasploit-update-modules-for-audiobookshelf-litellm-next-js-dalfox-and-more",
+    "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
     "https://www.rapid7.com/blog/post/so-aligning-security-programmes-with-nis2-requirements",
     "https://www.rapid7.com/blog/post/so-nis2-compliance-turn-readiness-into-resilience",
     "https://www.rapid7.com/blog/post/so-rapid7-named-leader-2026-gartner-magic-quadrant-integrated-security-operations-center-systems-isocs",
@@ -580,13 +586,6 @@
   ],
   "meta": {
     "topic_hashes": {
-      "f152431b25e2": "2026-11-26T05:01:05.005825+00:00",
-      "8b1938342bb5": "2026-11-26T05:01:05.005876+00:00",
-      "b05ccdcff3af": "2026-11-26T05:01:05.005888+00:00",
-      "1db9dca31093": "2026-11-26T05:01:05.005899+00:00",
-      "3a1ccb32e452": "2026-11-26T05:01:05.005908+00:00",
-      "13ea0b76cb25": "2026-11-26T05:01:05.005918+00:00",
-      "3ee4daa68d99": "2026-11-27T11:59:33.652048+00:00",
       "77584550fd53": "2026-11-29T11:45:57.217739+00:00",
       "0b23127522d4": "2026-12-07T13:03:28.150432+00:00",
       "9a5e2a805066": "2026-12-04T04:07:04.744756+00:00",
@@ -601,10 +600,16 @@
       "4e26a75ab711": "2026-12-09T16:21:53.990078+00:00",
       "08621f37c86a": "2026-12-09T16:21:53.990106+00:00",
       "8db3076bf4bd": "2026-12-09T16:21:53.990141+00:00",
-      "067a7d8fa4f0": "2026-12-09T16:21:53.990173+00:00"
+      "067a7d8fa4f0": "2026-12-09T16:21:53.990173+00:00",
+      "575eeb034538": "2026-12-11T19:18:14.782948+00:00",
+      "5179b3143d69": "2026-12-11T19:18:14.783012+00:00",
+      "2e6de52df970": "2026-12-11T19:18:14.783030+00:00",
+      "b415b39f4141": "2026-12-11T19:18:14.783044+00:00",
+      "88704e2aed45": "2026-12-11T19:18:14.783058+00:00",
+      "274ea9af8d73": "2026-12-11T19:18:14.783074+00:00"
     },
-    "last_post_id": "urn:li:share:7536465154717208576",
-    "last_posted_at_utc": "2026-12-09T16:21:53.990192+00:00",
+    "last_post_id": "urn:li:share:7537234307237429248",
+    "last_posted_at_utc": "2026-12-11T19:18:14.783081+00:00",
     "last_format": "digest"
   }
 }
