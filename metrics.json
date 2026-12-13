@@ -1,14 +1,14 @@
 {
-  "total_posts": 258,
+  "total_posts": 259,
   "posts_today": 1,
-  "last_post_date": "2026-12-11",
+  "last_post_date": "2026-12-13",
   "formats_used": {
     "case_study": 10,
     "deep_dive": 5,
     "lessons": 10,
     "digest": 116,
     "lessons_learned": 13,
-    "technical_deep_dives": 15,
+    "technical_deep_dives": 16,
     "industry_predictions": 28,
     "career_advice": 29,
     "controversial_takes": 16,
@@ -33,7 +33,7 @@
     "www.mend.io": 2,
     "unit42.paloaltonetworks.com": 7,
     "www.hashicorp.com": 19,
-    "growth_plan": 126,
+    "growth_plan": 127,
     "snyk.io": 9,
     "netflixtechblog.medium.com": 8,
     "about.gitlab.com": 35,
@@ -306,14 +306,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-03-26",
-      "time": "2026-03-26T07:57:37.251479+00:00",
-      "format": "industry_predictions",
-      "sources": [
-        "growth_plan"
-      ]
-    },
     {
       "date": "2026-03-26",
       "time": "2026-03-26T13:06:07.556768+00:00",
@@ -1186,16 +1178,21 @@
         "blog.rapid7.com",
         "blog.checkpoint.com"
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "time": "2026-12-13T17:21:55.316913+00:00",
+      "format": "technical_deep_dives",
+      "sources": [
+        "growth_plan"
+      ]
     }
   ],
-  "posts_created": 231,
-  "last_post_content": "\ud83e\udde9 Architecture patterns for scale and resilience.\nStrategic thinkers track what moves the reliability needle. Here\u2019s the latest.\n\n\ud83d\udccc WHAT CAUGHT OUR ATTENTION:\n\n1\ufe0f\u20e3 BUILDING OBSERVABILITY AND OPERATIONS FOR HUMANS AND AGENTS ALIKE\n\nWhat we monitor, and how, has changed&nbsp; For years, we built operations around two assumptions: software follows instructions, and people figure out what went wrong.\n\n\ud83d\udca1 KEY INSIGHT: Distributed tracing surfaces system behavior that aggregate metrics cannot reveal\n\ud83d\udd17 Read more: https://aws.amazon.com/blogs/mt/building-observability-and-operations-for-humans-and-agents-alike/\n\n2\ufe0f\u20e3 \u30d1\u30ca\u30bd\u30cb\u30c3\u30af \u30b3\u30cd\u30af\u30c8\u3001SAAS\u5171\u901a\u30d7\u30e9\u30c3\u30c8\u30d5\u30a9\u30fc\u30e0\u306e\u7d71\u5408\u53ef\u89b3\u6e2c\u6027\u57fa\u76e4\u306b\u300cGRAFANA CLOUD\u300d\u3092\u63a1\u7528\n\n\u82f1\u8a9e\u7248\u306f\u3053\u3061\u3089 \u2014 AI\u3092\u6d3b\u7528\u3057\u305f\u30d5\u30eb\u30b9\u30bf\u30c3\u30af\u904b\u7528\u306e\u66f4\u306a\u308b\u9ad8\u5ea6\u5316\u3068\u3001AI\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u76e3\u8996\u3092\u540c\u6642\u306b\u63a8\u9032 \u2014 \u30aa\u30fc\u30d7\u30f3\u306a\u53ef\u89b3\u6e2c\u6027\uff08\u30aa\u30d6\u30b6\u30fc\u30d0\u30d3\u30ea\u30c6\u30a3\uff09\u30af\u30e9\u30a6\u30c9\u3092\u63d0\u4f9b\u3059\u308b Grafana Labs \uff08\u65e5\u672c\u6cd5\u4eba\uff1a\u30b0\u30e9\u30d5\u30a1\u30ca\u30e9\u30dc\u65e5\u672c\u5408\u540c\u4f1a\u793e\uff09\u306f\u672c\u65e5\u3001 \u30d1\u30ca\u30bd\u30cb\u30c3\u30af\u30b3\u30cd\u30af\u30c8 \u304c\u3001\u540c\u793e\u306e\u30af\u30e9\u30a6\u30c9\u30a8\u30f3\u30b8\u30cb\u30a2\u30ea\u30f3\u30b0\u30bb\u30f3\u30bf\u30fc\uff08CEC\uff09\u304c\u7ba1\u7406\u3059\u308b\u5171\u901aSaaS\u57fa\u76e4\u306e\u7d71\u5408\u30aa\u30d6\u30b6...\n\n\ud83d\udca1 KEY INSIGHT: Distributed tracing surfaces system behavior that aggregate metrics cannot reveal\n\ud83d\udd17 Read more: https://grafana.com/blog/jp-panasonic-connect-selects-grafana-cloud-as-the-unified-observability-platform/\n\n3\ufe0f\u20e3 HUMAN REVIEW IN AGENT OBSERVABILITY: NEW FUNCTIONALITY FOR WHEN A JUDGE ISN'T ENOUGH\n\n...\nAgent Observability in Grafana Cloud shows what your AI agents do in production: their conversations, their costs, and the quality of their answers. To measure quality, you can evaluate live traffic with LLM judges, rules such as a regex or a JSON schema, or scores that your own code sends. But sometimes automated evaluation isn&#039;t enough. While it can help assess clarity, completeness, an\n\n\ud83d\udca1 KEY INSIGHT: Distributed tracing surfaces system behavior that aggregate metrics cannot reveal\n\ud83d\udd17 Read more: https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/\n\n\ud83d\udcac WHAT WOULD YOU PRIORITIZE FIRST?\n\n#Infrastructure #DevOps #Security #CloudNative #Kubernetes #Engineering #DevSecOps\n\n\u2753 WHAT\u2019S YOUR TAKE ON THESE DEVELOPMENTS?",
-  "last_post_format": "digest",
+  "posts_created": 232,
+  "last_post_content": "In 2026, building an internal developer platform from scratch is no longer optional. Here's why:\n\nKey insights on building an internal developer platform from scratch:\n\n\u2022 Problem statement with context\n\u2022 Technical constraints and requirements\n\u2022 Solution architecture with diagrams\n\u2022 Implementation challenges and solutions\n\nWhat other solutions have you used for similar problems?\n\n#artificialintelligence #sre #gitops #devops #cloudengineering",
+  "last_post_format": "technical_deep_dives",
   "last_post_sources": [
-    "blog.checkpoint.com",
-    "grafana.com",
-    "blog.rapid7.com",
-    "aws.amazon.com"
+    "growth_plan"
   ],
-  "last_post_timestamp": "2026-12-11T19:18:14.784926+00:00"
+  "last_post_timestamp": "2026-12-13T17:21:55.318042+00:00"
 }
