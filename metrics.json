@@ -1,12 +1,12 @@
 {
-  "total_posts": 259,
+  "total_posts": 260,
   "posts_today": 1,
-  "last_post_date": "2026-12-13",
+  "last_post_date": "2026-12-15",
   "formats_used": {
     "case_study": 10,
     "deep_dive": 5,
     "lessons": 10,
-    "digest": 116,
+    "digest": 117,
     "lessons_learned": 13,
     "technical_deep_dives": 16,
     "industry_predictions": 28,
@@ -26,8 +26,8 @@
     "blog.checkpoint.com": 27,
     "www.crowdstrike.com": 20,
     "blog.qualys.com": 4,
-    "aws.amazon.com": 35,
-    "www.cncf.io": 57,
+    "aws.amazon.com": 37,
+    "www.cncf.io": 60,
     "blog.rapid7.com": 26,
     "feeds.feedburner.com": 8,
     "www.mend.io": 2,
@@ -38,7 +38,7 @@
     "netflixtechblog.medium.com": 8,
     "about.gitlab.com": 35,
     "martinfowler.com": 9,
-    "www.aquasec.com": 3,
+    "www.aquasec.com": 4,
     "azure.microsoft.com": 12,
     "www.sonarsource.com": 5,
     "blog.gitguardian.com": 6,
@@ -306,14 +306,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-03-26",
-      "time": "2026-03-26T13:06:07.556768+00:00",
-      "format": "career_advice",
-      "sources": [
-        "growth_plan"
-      ]
-    },
     {
       "date": "2026-03-29",
       "time": "2026-03-29T06:09:32.671329+00:00",
@@ -1186,13 +1178,28 @@
       "sources": [
         "growth_plan"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "time": "2026-12-15T22:56:06.566836+00:00",
+      "format": "digest",
+      "sources": [
+        "www.cncf.io",
+        "aws.amazon.com",
+        "aws.amazon.com",
+        "www.cncf.io",
+        "www.cncf.io",
+        "www.aquasec.com"
+      ]
     }
   ],
-  "posts_created": 232,
-  "last_post_content": "In 2026, building an internal developer platform from scratch is no longer optional. Here's why:\n\nKey insights on building an internal developer platform from scratch:\n\n\u2022 Problem statement with context\n\u2022 Technical constraints and requirements\n\u2022 Solution architecture with diagrams\n\u2022 Implementation challenges and solutions\n\nWhat other solutions have you used for similar problems?\n\n#artificialintelligence #sre #gitops #devops #cloudengineering",
-  "last_post_format": "technical_deep_dives",
+  "posts_created": 233,
+  "last_post_content": "\ud83d\udee1\ufe0f Security, compliance, and trust: the essentials.\nTop teams separate signal from noise in modern infrastructure. Insights below.\n\n\ud83d\udccc THIS WEEK'S STANDOUTS:\n\n1\ufe0f\u20e3 WHAT\u2019S ON THE AGENDA IN BARCELONA? THE KUBECON + CLOUDNATIVECON EUROPE 2027 SCHEDULE IS LIVE\n\nWhat happens when AI agents become another workload that platform teams need to manage? How do we balance the growing demand for compute with the realities of infrastructure...\n\n\ud83d\udca1 KEY INSIGHT: Cloud-native design patterns require genuine architectural commitment to deliver their expected benefits\n\ud83d\udd17 Read more: https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/\n\n2\ufe0f\u20e3 AUTOMATE NETWORK FORENSICS WITH NHI AND AWS OPS AGENT NETWORKING SPECIALIST\n\nWhen a transient network event affects the traffic of your&nbsp;Amazon Elastic Compute Cloud&nbsp;(Amazon EC2) workloads,&nbsp;Network Health Indicators&nbsp;(NHI)...\n\n\ud83d\udca1 KEY INSIGHT: Serverless computing changes the operational model and requires a corresponding shift in observability approach\n\ud83d\udd17 Read more: https://aws.amazon.com/blogs/mt/automate-network-forensics-with-nhi-and-aws-ops-agent-networking-specialist/\n\n3\ufe0f\u20e3 GOVERNING YOUR AI WORKLOADS ON AWS AT SCALE: OPERATING MODEL, ACCOUNT FOUNDATION, AND AGENT ACCESS\n\nLearn how to put AI governance into practice on AWS: choose a federated operating model with an AI Center of Excellence, tie governance processes to the AWS AI Security...\n\n\ud83d\udca1 KEY INSIGHT: Cloud-native design patterns require genuine architectural commitment to deliver their expected benefits\n\ud83d\udd17 Read more: https://aws.amazon.com/blogs/mt/governing-your-ai-workloads-on-aws-at-scale-operating-model-account-foundation-and-agent-access/\n\n\ud83d\udcac WHAT WOULD YOU PRIORITIZE FIRST?\n\n#CloudNative #DevSecOps #Observability #Platform #Infra #Kubernetes #DevOps\n\n\u2753 WHAT DID WE MISS?",
+  "last_post_format": "digest",
   "last_post_sources": [
-    "growth_plan"
+    "aws.amazon.com",
+    "www.aquasec.com",
+    "www.cncf.io"
   ],
-  "last_post_timestamp": "2026-12-13T17:21:55.318042+00:00"
+  "last_post_timestamp": "2026-12-15T22:56:06.567879+00:00"
 }

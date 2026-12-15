@@ -52,6 +52,7 @@
     "https://aws.amazon.com/blogs/mt/ai-powered-anomaly-detection-for-aws-systems-manager-session-manager-logs-using-amazon-bedrock/",
     "https://aws.amazon.com/blogs/mt/analyzing-claude-code-usage-with-cloudwatch-and-opentelemetry/",
     "https://aws.amazon.com/blogs/mt/automate-ci-cd-troubleshooting-with-aws-devops-agent-and-github/",
+    "https://aws.amazon.com/blogs/mt/automate-network-forensics-with-nhi-and-aws-ops-agent-networking-specialist/",
     "https://aws.amazon.com/blogs/mt/automate-rca-across-servicenow-dynatrace-and-slack-with-aws-devops-agent/",
     "https://aws.amazon.com/blogs/mt/autonomous-root-cause-analysis-for-aws-systems-manager-patch-failures-using-aws-devops-agent/",
     "https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/",
@@ -65,6 +66,7 @@
     "https://aws.amazon.com/blogs/mt/find-your-logging-gaps-before-they-become-compliance-gaps-with-cloudtrail-data-event-coverage/",
     "https://aws.amazon.com/blogs/mt/from-2-am-alarm-to-answer-security-triage-with-aws-devops-agent/",
     "https://aws.amazon.com/blogs/mt/from-monolith-to-multi-account-pinterests-aws-organization-transformation-journey/",
+    "https://aws.amazon.com/blogs/mt/governing-your-ai-workloads-on-aws-at-scale-operating-model-account-foundation-and-agent-access/",
     "https://aws.amazon.com/blogs/mt/how-amazon-achieved-full-stack-observability-across-400-offices-with-amazon-opensearch-serverless/",
     "https://aws.amazon.com/blogs/mt/how-nubank-automated-disaster-recovery-with-the-aws-devops-agent/",
     "https://aws.amazon.com/blogs/mt/innovation-sandbox-on-aws-with-real-time-analytics-dashboard/",
@@ -265,6 +267,7 @@
     "https://www.aquasec.com/blog/cloud-threat-detection-and-the-growing-role-of-secops/",
     "https://www.aquasec.com/blog/http2shell-vulnerability-how-should-security-teams-assess-and-reduce-exposure/",
     "https://www.aquasec.com/blog/post-quantum-cryptography-how-do-you-know-where-your-cloud-workloads-are-exposed/",
+    "https://www.aquasec.com/blog/runtime-security-evaluation-ai/",
     "https://www.cncf.io/announcements/2025/12/17/cncf-welcomes-12-new-silver-members-emphasizing-a-growing-need-for-observability-and-automation/",
     "https://www.cncf.io/announcements/2026/01/07/viettel-joins-the-cloud-native-computing-foundation-as-a-gold-member/",
     "https://www.cncf.io/announcements/2026/01/14/cloud-native-computing-foundation-announces-dragonflys-graduation/",
@@ -321,6 +324,9 @@
     "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/",
     "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/",
     "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/",
+    "https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next/",
+    "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
+    "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/",
     "https://www.crowdstrike.com/en-us/blog/ai-tool-poisoning/",
     "https://www.crowdstrike.com/en-us/blog/architecture-of-agentic-defense-inside-the-falcon-platform/",
     "https://www.crowdstrike.com/en-us/blog/built-for-scale-powered-by-ai-innovation-driving-falcon-exposure-management/",
@@ -606,10 +612,16 @@
       "b415b39f4141": "2026-12-11T19:18:14.783044+00:00",
       "88704e2aed45": "2026-12-11T19:18:14.783058+00:00",
       "274ea9af8d73": "2026-12-11T19:18:14.783074+00:00",
-      "23f6548ee87c": "2026-12-13T17:21:55.315764+00:00"
+      "23f6548ee87c": "2026-12-13T17:21:55.315764+00:00",
+      "ac536bd8b16e": "2026-12-15T22:56:06.565512+00:00",
+      "820df34d534a": "2026-12-15T22:56:06.565549+00:00",
+      "a78dbc046a7c": "2026-12-15T22:56:06.565574+00:00",
+      "ae925facbe6e": "2026-12-15T22:56:06.565595+00:00",
+      "d13933d2b7be": "2026-12-15T22:56:06.565615+00:00",
+      "1d3e47e0e1fd": "2026-12-15T22:56:06.565634+00:00"
     },
-    "last_post_id": "urn:li:share:7537929811227369472",
-    "last_posted_at_utc": "2026-12-13T17:21:55.315807+00:00",
-    "last_format": "technical_deep_dives"
+    "last_post_id": "urn:li:share:7538738688202240000",
+    "last_posted_at_utc": "2026-12-15T22:56:06.565646+00:00",
+    "last_format": "digest"
   }
 }
