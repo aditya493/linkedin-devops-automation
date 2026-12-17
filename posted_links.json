@@ -6,6 +6,7 @@
     "http://microservices.io//post/architecture/2026/01/29/about-idea-to-code.html",
     "https://about.gitlab.com/blog/2025-owasp-top-10-whats-changed-and-why-it-matters/",
     "https://about.gitlab.com/blog/ai-catalog-discover-and-share-agents/",
+    "https://about.gitlab.com/blog/ai-generated-code-safe-to-ship/",
     "https://about.gitlab.com/blog/ai-is-reshaping-devsecops-attend-gitlab-transcend-to-see-whats-next/",
     "https://about.gitlab.com/blog/building-trust-in-agentic-tools-what-we-learned-from-our-users/",
     "https://about.gitlab.com/blog/customizing-gitlab-duo-chat-rules-prompts-workflows/",
@@ -143,6 +144,9 @@
     "https://engineering.fb.com/2026/06/03/data-center-engineering/lights-out-systems-on-validating-instant-power-loss-readiness/",
     "https://engineering.fb.com/2026/06/25/security/privacy-aware-infrastructure-in-the-ai-native-era-an-asset-classification-case-study/",
     "https://engineering.fb.com/2026/10/12/open-source/ocp-summit-2026-powering-ai-with-open-innovations-in-scale-up-scale-out-and-scale-across-networks/",
+    "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+    "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+    "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
     "https://github.blog/engineering/from-pixels-to-characters-the-engineering-behind-github-copilot-clis-animated-ascii-banner/",
     "https://github.blog/engineering/infrastructure/when-protections-outlive-their-purpose-a-lesson-on-managing-defense-systems-at-scale/",
     "https://grafana.com/blog/-grafana-s-big-tent-podcast-anthropic-on-agentic-coding-observability-and-the-future-of-software-engineering/",
@@ -218,6 +222,7 @@
     "https://kubernetes.io/blog/2026/07/31/kubernetes-v1-37-sneak-peek/",
     "https://kubernetes.io/blog/2026/09/15/kubernetes-v1-37-pod-level-resource-managers-beta/",
     "https://kubernetes.io/blog/2026/09/16/kubernetes-v1-37-hardening-container-storage/",
+    "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
     "https://martinfowler.com/articles/2025-music.html",
     "https://martinfowler.com/articles/convo-what-how.html",
     "https://martinfowler.com/articles/data-product-platform-nav.html",
@@ -230,6 +235,7 @@
     "https://netflixtechblog.com/data-bridge-how-netflix-simplifies-data-movement-36d10d91c313?source=rss-c3aeaf49d8a4------2",
     "https://netflixtechblog.com/dynamically-splitting-wide-partitions-in-cassandra-for-time-series-workloads-0eded064f456?source=rss-c3aeaf49d8a4------2",
     "https://netflixtechblog.com/genrec-towards-llm-native-recommendation-at-netflix-f20be6f643e3?source=rss-c3aeaf49d8a4------2",
+    "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss-c3aeaf49d8a4------2",
     "https://netflixtechblog.com/modeling-device-capabilities-for-analytics-e7607acebde8?source=rss-c3aeaf49d8a4------2",
     "https://netflixtechblog.com/reliable-gpu-compute-for-large-training-inference-jobs-d62b03a96d7a?source=rss-c3aeaf49d8a4------2",
     "https://netflixtechblog.com/the-ai-evolution-of-graph-search-at-netflix-d416ec5b1151?source=rss-c3aeaf49d8a4------2",
@@ -618,10 +624,16 @@
       "a78dbc046a7c": "2026-12-15T22:56:06.565574+00:00",
       "ae925facbe6e": "2026-12-15T22:56:06.565595+00:00",
       "d13933d2b7be": "2026-12-15T22:56:06.565615+00:00",
-      "1d3e47e0e1fd": "2026-12-15T22:56:06.565634+00:00"
+      "1d3e47e0e1fd": "2026-12-15T22:56:06.565634+00:00",
+      "a6c81e7d6303": "2026-12-17T09:34:55.048464+00:00",
+      "ea895cba2606": "2026-12-17T09:34:55.048508+00:00",
+      "3ef9b35d89ee": "2026-12-17T09:34:55.048526+00:00",
+      "df9caaca02a3": "2026-12-17T09:34:55.048543+00:00",
+      "ba6fa8cd1ea1": "2026-12-17T09:34:55.048558+00:00",
+      "fe1166ff7b59": "2026-12-17T09:34:55.048589+00:00"
     },
-    "last_post_id": "urn:li:share:7538738688202240000",
-    "last_posted_at_utc": "2026-12-15T22:56:06.565646+00:00",
+    "last_post_id": "urn:li:share:7539261836769013760",
+    "last_posted_at_utc": "2026-12-17T09:34:55.048600+00:00",
     "last_format": "digest"
   }
 }

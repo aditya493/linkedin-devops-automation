@@ -1,12 +1,12 @@
 {
-  "total_posts": 260,
+  "total_posts": 261,
   "posts_today": 1,
-  "last_post_date": "2026-12-15",
+  "last_post_date": "2026-12-17",
   "formats_used": {
     "case_study": 10,
     "deep_dive": 5,
     "lessons": 10,
-    "digest": 117,
+    "digest": 118,
     "lessons_learned": 13,
     "technical_deep_dives": 16,
     "industry_predictions": 28,
@@ -16,12 +16,12 @@
   },
   "sources_used": {
     "www.infoq.com": 140,
-    "kubernetes.io": 30,
+    "kubernetes.io": 31,
     "www.docker.com": 24,
     "krebsonsecurity.com": 7,
     "blog.pagerduty.com": 1,
     "blog.newrelic.com": 10,
-    "engineering.fb.com": 9,
+    "engineering.fb.com": 12,
     "blog.google": 5,
     "blog.checkpoint.com": 27,
     "www.crowdstrike.com": 20,
@@ -35,8 +35,8 @@
     "www.hashicorp.com": 19,
     "growth_plan": 127,
     "snyk.io": 9,
-    "netflixtechblog.medium.com": 8,
-    "about.gitlab.com": 35,
+    "netflixtechblog.medium.com": 9,
+    "about.gitlab.com": 36,
     "martinfowler.com": 9,
     "www.aquasec.com": 4,
     "azure.microsoft.com": 12,
@@ -306,14 +306,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-03-29",
-      "time": "2026-03-29T06:09:32.671329+00:00",
-      "format": "industry_predictions",
-      "sources": [
-        "growth_plan"
-      ]
-    },
     {
       "date": "2026-03-30",
       "time": "2026-03-30T13:11:27.729076+00:00",
@@ -1191,15 +1183,29 @@
         "www.cncf.io",
         "www.aquasec.com"
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "time": "2026-12-17T09:34:55.049807+00:00",
+      "format": "digest",
+      "sources": [
+        "about.gitlab.com",
+        "engineering.fb.com",
+        "netflixtechblog.medium.com",
+        "kubernetes.io",
+        "engineering.fb.com",
+        "engineering.fb.com"
+      ]
     }
   ],
-  "posts_created": 233,
-  "last_post_content": "\ud83d\udee1\ufe0f Security, compliance, and trust: the essentials.\nTop teams separate signal from noise in modern infrastructure. Insights below.\n\n\ud83d\udccc THIS WEEK'S STANDOUTS:\n\n1\ufe0f\u20e3 WHAT\u2019S ON THE AGENDA IN BARCELONA? THE KUBECON + CLOUDNATIVECON EUROPE 2027 SCHEDULE IS LIVE\n\nWhat happens when AI agents become another workload that platform teams need to manage? How do we balance the growing demand for compute with the realities of infrastructure...\n\n\ud83d\udca1 KEY INSIGHT: Cloud-native design patterns require genuine architectural commitment to deliver their expected benefits\n\ud83d\udd17 Read more: https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/\n\n2\ufe0f\u20e3 AUTOMATE NETWORK FORENSICS WITH NHI AND AWS OPS AGENT NETWORKING SPECIALIST\n\nWhen a transient network event affects the traffic of your&nbsp;Amazon Elastic Compute Cloud&nbsp;(Amazon EC2) workloads,&nbsp;Network Health Indicators&nbsp;(NHI)...\n\n\ud83d\udca1 KEY INSIGHT: Serverless computing changes the operational model and requires a corresponding shift in observability approach\n\ud83d\udd17 Read more: https://aws.amazon.com/blogs/mt/automate-network-forensics-with-nhi-and-aws-ops-agent-networking-specialist/\n\n3\ufe0f\u20e3 GOVERNING YOUR AI WORKLOADS ON AWS AT SCALE: OPERATING MODEL, ACCOUNT FOUNDATION, AND AGENT ACCESS\n\nLearn how to put AI governance into practice on AWS: choose a federated operating model with an AI Center of Excellence, tie governance processes to the AWS AI Security...\n\n\ud83d\udca1 KEY INSIGHT: Cloud-native design patterns require genuine architectural commitment to deliver their expected benefits\n\ud83d\udd17 Read more: https://aws.amazon.com/blogs/mt/governing-your-ai-workloads-on-aws-at-scale-operating-model-account-foundation-and-agent-access/\n\n\ud83d\udcac WHAT WOULD YOU PRIORITIZE FIRST?\n\n#CloudNative #DevSecOps #Observability #Platform #Infra #Kubernetes #DevOps\n\n\u2753 WHAT DID WE MISS?",
+  "posts_created": 234,
+  "last_post_content": "\u26a1\ufe0f Strategic moves in cloud and infra.\nTop teams separate signal from noise in modern infrastructure. Insights below.\n\n\ud83d\udccc OBSERVABILITY INSIGHTS:\n\n1\ufe0f\u20e3 WHO DECIDES WHETHER AI-GENERATED CODE IS SAFE TO SHIP?\n\nAs agents write more of your code, the bottleneck moves from writing changes to trusting them in production. An AI security review by your coding tools might look like the...\n\n\ud83d\udca1 KEY INSIGHT: Automated vulnerability scanning in CI/CD reduces the window of exposure for known vulnerabilities\n\ud83d\udd17 Read more: https://about.gitlab.com/blog/ai-generated-code-safe-to-ship/\n\n2\ufe0f\u20e3 EXPLORING AI-ASSISTED PRIVACY VULNERABILITY DISCOVERY\n\nPart of privacy compliance is continuously testing for privacy vulnerabilities \u2014 checking whether implementations meet the privacy requirements they are built against.\n\n\ud83d\udca1 KEY INSIGHT: Identifying vulnerabilities earlier in the development lifecycle reduces remediation cost significantly\n\ud83d\udd17 Read more: https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/\n\n3\ufe0f\u20e3 ISOLATING, OBSERVING AND CONTROLLING AI AGENTS\n\nHow Netflix sandboxed agents without slowing developers down Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens At Netflix we embrace AI agents for tasks...\n\n\ud83d\udca1 KEY INSIGHT: AI-assisted tooling can reduce toil and improve consistency in structured, well-defined workflows\n\ud83d\udd17 Read more: https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss-c3aeaf49d8a4------2\n\n\ud83d\udcac WHAT WOULD YOU PRIORITIZE FIRST?\n\n#Infrastructure #DevOps #Security #CloudNative #Kubernetes #Engineering #DevSecOps\n\n\u2753 WHICH TREND RESONATES MOST WITH YOUR TEAM?",
   "last_post_format": "digest",
   "last_post_sources": [
-    "aws.amazon.com",
-    "www.aquasec.com",
-    "www.cncf.io"
+    "about.gitlab.com",
+    "engineering.fb.com",
+    "netflixtechblog.medium.com",
+    "kubernetes.io"
   ],
-  "last_post_timestamp": "2026-12-15T22:56:06.567879+00:00"
+  "last_post_timestamp": "2026-12-17T09:34:55.050684+00:00"
 }
