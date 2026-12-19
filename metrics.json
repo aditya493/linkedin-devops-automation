@@ -1,7 +1,7 @@
 {
-  "total_posts": 261,
+  "total_posts": 262,
   "posts_today": 1,
-  "last_post_date": "2026-12-17",
+  "last_post_date": "2026-12-19",
   "formats_used": {
     "case_study": 10,
     "deep_dive": 5,
@@ -10,7 +10,7 @@
     "lessons_learned": 13,
     "technical_deep_dives": 16,
     "industry_predictions": 28,
-    "career_advice": 29,
+    "career_advice": 30,
     "controversial_takes": 16,
     "ai_and_automation": 16
   },
@@ -33,7 +33,7 @@
     "www.mend.io": 2,
     "unit42.paloaltonetworks.com": 7,
     "www.hashicorp.com": 19,
-    "growth_plan": 127,
+    "growth_plan": 128,
     "snyk.io": 9,
     "netflixtechblog.medium.com": 9,
     "about.gitlab.com": 36,
@@ -306,14 +306,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-03-30",
-      "time": "2026-03-30T13:11:27.729076+00:00",
-      "format": "career_advice",
-      "sources": [
-        "growth_plan"
-      ]
-    },
     {
       "date": "2026-03-31",
       "time": "2026-03-31T05:04:51.410179+00:00",
@@ -1196,16 +1188,21 @@
         "engineering.fb.com",
         "engineering.fb.com"
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "2026-12-19T09:02:36.100027+00:00",
+      "format": "career_advice",
+      "sources": [
+        "growth_plan"
+      ]
     }
   ],
-  "posts_created": 234,
-  "last_post_content": "\u26a1\ufe0f Strategic moves in cloud and infra.\nTop teams separate signal from noise in modern infrastructure. Insights below.\n\n\ud83d\udccc OBSERVABILITY INSIGHTS:\n\n1\ufe0f\u20e3 WHO DECIDES WHETHER AI-GENERATED CODE IS SAFE TO SHIP?\n\nAs agents write more of your code, the bottleneck moves from writing changes to trusting them in production. An AI security review by your coding tools might look like the...\n\n\ud83d\udca1 KEY INSIGHT: Automated vulnerability scanning in CI/CD reduces the window of exposure for known vulnerabilities\n\ud83d\udd17 Read more: https://about.gitlab.com/blog/ai-generated-code-safe-to-ship/\n\n2\ufe0f\u20e3 EXPLORING AI-ASSISTED PRIVACY VULNERABILITY DISCOVERY\n\nPart of privacy compliance is continuously testing for privacy vulnerabilities \u2014 checking whether implementations meet the privacy requirements they are built against.\n\n\ud83d\udca1 KEY INSIGHT: Identifying vulnerabilities earlier in the development lifecycle reduces remediation cost significantly\n\ud83d\udd17 Read more: https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/\n\n3\ufe0f\u20e3 ISOLATING, OBSERVING AND CONTROLLING AI AGENTS\n\nHow Netflix sandboxed agents without slowing developers down Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens At Netflix we embrace AI agents for tasks...\n\n\ud83d\udca1 KEY INSIGHT: AI-assisted tooling can reduce toil and improve consistency in structured, well-defined workflows\n\ud83d\udd17 Read more: https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss-c3aeaf49d8a4------2\n\n\ud83d\udcac WHAT WOULD YOU PRIORITIZE FIRST?\n\n#Infrastructure #DevOps #Security #CloudNative #Kubernetes #Engineering #DevSecOps\n\n\u2753 WHICH TREND RESONATES MOST WITH YOUR TEAM?",
-  "last_post_format": "digest",
+  "posts_created": 235,
+  "last_post_content": "DevOps culture transformation shows what works. This matters.\n\nA common mistake that teaches everything about from devops to platform engineering: career transition guide.\n\nKey insights on from devops to platform engineering: career transition guide:\n\n\u2022 Career milestone or challenge context\n\u2022 3-5 specific strategies that work\n\u2022 Common mistakes to avoid\n\u2022 Resources for getting started\n\nWhat's the best career advice you've received in tech?\n\n#devops #techin2026 #sre #serverless #automation",
+  "last_post_format": "career_advice",
   "last_post_sources": [
-    "about.gitlab.com",
-    "engineering.fb.com",
-    "netflixtechblog.medium.com",
-    "kubernetes.io"
+    "growth_plan"
   ],
-  "last_post_timestamp": "2026-12-17T09:34:55.050684+00:00"
+  "last_post_timestamp": "2026-12-19T09:02:36.101357+00:00"
 }
