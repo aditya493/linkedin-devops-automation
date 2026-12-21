@@ -1,12 +1,12 @@
 {
-  "total_posts": 262,
+  "total_posts": 263,
   "posts_today": 1,
-  "last_post_date": "2026-12-19",
+  "last_post_date": "2026-12-21",
   "formats_used": {
     "case_study": 10,
     "deep_dive": 5,
     "lessons": 10,
-    "digest": 118,
+    "digest": 119,
     "lessons_learned": 13,
     "technical_deep_dives": 16,
     "industry_predictions": 28,
@@ -17,7 +17,7 @@
   "sources_used": {
     "www.infoq.com": 140,
     "kubernetes.io": 31,
-    "www.docker.com": 24,
+    "www.docker.com": 25,
     "krebsonsecurity.com": 7,
     "blog.pagerduty.com": 1,
     "blog.newrelic.com": 10,
@@ -26,7 +26,7 @@
     "blog.checkpoint.com": 27,
     "www.crowdstrike.com": 20,
     "blog.qualys.com": 4,
-    "aws.amazon.com": 37,
+    "aws.amazon.com": 40,
     "www.cncf.io": 60,
     "blog.rapid7.com": 26,
     "feeds.feedburner.com": 8,
@@ -39,7 +39,7 @@
     "about.gitlab.com": 36,
     "martinfowler.com": 9,
     "www.aquasec.com": 4,
-    "azure.microsoft.com": 12,
+    "azure.microsoft.com": 13,
     "www.sonarsource.com": 5,
     "blog.gitguardian.com": 6,
     "engineering.atspotify.com": 4,
@@ -51,7 +51,7 @@
     "blog.cloudflare.com": 3,
     "dropbox.tech": 1,
     "blog.uptimerobot.com": 1,
-    "grafana.com": 38
+    "grafana.com": 39
   },
   "errors": [
     {
@@ -306,14 +306,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-03-31",
-      "time": "2026-03-31T05:04:51.410179+00:00",
-      "format": "controversial_takes",
-      "sources": [
-        "growth_plan"
-      ]
-    },
     {
       "date": "2026-04-02",
       "time": "2026-04-02T04:59:16.413223+00:00",
@@ -1196,13 +1188,29 @@
       "sources": [
         "growth_plan"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "time": "2026-12-21T10:23:41.603516+00:00",
+      "format": "digest",
+      "sources": [
+        "aws.amazon.com",
+        "grafana.com",
+        "aws.amazon.com",
+        "azure.microsoft.com",
+        "aws.amazon.com",
+        "www.docker.com"
+      ]
     }
   ],
-  "posts_created": 235,
-  "last_post_content": "DevOps culture transformation shows what works. This matters.\n\nA common mistake that teaches everything about from devops to platform engineering: career transition guide.\n\nKey insights on from devops to platform engineering: career transition guide:\n\n\u2022 Career milestone or challenge context\n\u2022 3-5 specific strategies that work\n\u2022 Common mistakes to avoid\n\u2022 Resources for getting started\n\nWhat's the best career advice you've received in tech?\n\n#devops #techin2026 #sre #serverless #automation",
-  "last_post_format": "career_advice",
+  "posts_created": 236,
+  "last_post_content": "\ud83e\udde9 Architecture patterns for scale and resilience.\nEngineering visionaries spotlight what matters most this week.\n\n\ud83d\udccc COLLABORATION WINS:\n\n1\ufe0f\u20e3 CUSTOM TEST TEMPLATES: VALIDATE RESILIENCE YOUR WAY WITH THE NEXT GENERATION OF AWS RESILIENCE HUB\n\nWhat is the next generation of AWS Resilience Hub? &nbsp;In May 2026, AWS launched the next generation of AWS Resilience Hub.\n\n\ud83d\udca1 KEY INSIGHT: Cloud-native design patterns require genuine architectural commitment to deliver their expected benefits\n\ud83d\udd17 Read more: https://aws.amazon.com/blogs/mt/custom-test-templates-validate-resilience-your-way-with-the-next-generation-of-aws-resilience-hub/\n\n2\ufe0f\u20e3 2027 OBSERVABILITY TRENDS AND PREDICTIONS FROM GRAFANA LABS: MORE DATA TO OBSERVE, MORE AI IN THE LOOP\n\n...\nIn 2026, engineers started shipping code written by agents. In 2027, we\u2019ll see the real-world implications of agent-driven development: more code means more services, more telemetry, and more AI in the loop. The teams that win will be the ones that can see what their agents did, what it cost, and, most importantly, why. We checked our read against the data: the 2026 Observability Survey (1,363\n\n\ud83d\udca1 KEY INSIGHT: Proactive observability enables issue detection before user impact, reducing incident severity\n\ud83d\udd17 Read more: https://grafana.com/blog/2027-observability-trends-and-predictions-from-grafana-labs/\n\n3\ufe0f\u20e3 AWS CLOUDFORMATION NOW SUPPORTS STACK ALIASES TO RENAME STACKS WITHOUT RECREATING THEM\n\nStack aliases let you give an existing AWS CloudFormation stack a new name without deleting it or recreating its resources. The original stack name keeps working while the...\n\n\ud83d\udca1 KEY INSIGHT: Serverless computing changes the operational model and requires a corresponding shift in observability approach\n\ud83d\udd17 Read more: https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/\n\n\ud83d\udcac WHAT DID WE MISS?\n\n#CloudNative #DevSecOps #Observability #Platform #Infra #Kubernetes #DevOps\n\n\u2753 WHICH SIGNAL WILL SHAPE YOUR ROADMAP?",
+  "last_post_format": "digest",
   "last_post_sources": [
-    "growth_plan"
+    "azure.microsoft.com",
+    "grafana.com",
+    "www.docker.com",
+    "aws.amazon.com"
   ],
-  "last_post_timestamp": "2026-12-19T09:02:36.101357+00:00"
+  "last_post_timestamp": "2026-12-21T10:23:41.604384+00:00"
 }

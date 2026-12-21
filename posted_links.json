@@ -42,6 +42,7 @@
     "https://aws.amazon.com/blogs/devops/accelerate-incident-resolution-with-pagerduty-and-aws-devops-agent/",
     "https://aws.amazon.com/blogs/devops/automating-aws-sdk-for-java-v1-to-v2-upgrades-with-aws-transform/",
     "https://aws.amazon.com/blogs/devops/aws-cloudformation-2025-year-in-review/",
+    "https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/",
     "https://aws.amazon.com/blogs/devops/aws-transform-custom-ai-driven-java-modernization-to-reduce-tech-debt/",
     "https://aws.amazon.com/blogs/devops/best-practices-for-deploying-aws-devops-agent-in-production/",
     "https://aws.amazon.com/blogs/devops/building-a-scalable-code-modernization-solution-with-aws-transform-custom/",
@@ -50,6 +51,7 @@
     "https://aws.amazon.com/blogs/devops/from-ai-agent-prototype-to-product-lessons-from-building-aws-devops-agent/",
     "https://aws.amazon.com/blogs/devops/supercharge-your-cloud-operations-with-the-kiro-power-for-aws-devops-agent/",
     "https://aws.amazon.com/blogs/devops/your-guide-to-the-developer-tools-track-at-aws-reinvent-2026/",
+    "https://aws.amazon.com/blogs/mt/agentic-patch-management-with-amazon-bedrock-agentcore-and-systems-manager/",
     "https://aws.amazon.com/blogs/mt/ai-powered-anomaly-detection-for-aws-systems-manager-session-manager-logs-using-amazon-bedrock/",
     "https://aws.amazon.com/blogs/mt/analyzing-claude-code-usage-with-cloudwatch-and-opentelemetry/",
     "https://aws.amazon.com/blogs/mt/automate-ci-cd-troubleshooting-with-aws-devops-agent-and-github/",
@@ -61,6 +63,7 @@
     "https://aws.amazon.com/blogs/mt/build-bespoke-operational-workflows-with-aws-devops-agent-custom-sre-agents/",
     "https://aws.amazon.com/blogs/mt/building-observability-and-operations-for-humans-and-agents-alike/",
     "https://aws.amazon.com/blogs/mt/cross-region-aws-privatelink-monitoring-with-amazon-cloudwatch-network-synthetic-monitor/",
+    "https://aws.amazon.com/blogs/mt/custom-test-templates-validate-resilience-your-way-with-the-next-generation-of-aws-resilience-hub/",
     "https://aws.amazon.com/blogs/mt/deploying-custom-terraform-to-lza-managed-accounts-with-aft/",
     "https://aws.amazon.com/blogs/mt/embracing-observability-for-the-ai-era-at-reinvent-2026/",
     "https://aws.amazon.com/blogs/mt/extend-amazon-cloudwatch-beyond-native-connectors-with-cribl-stream/",
@@ -83,6 +86,7 @@
     "https://azure.microsoft.com/en-us/blog/microsoft-recognized-as-a-leader-in-the-2026-gartner-magic-quadrant-for-distributed-hybrid-infrastructure/",
     "https://azure.microsoft.com/en-us/blog/microsofts-strategic-ai-datacenter-planning-enables-seamless-large-scale-nvidia-rubin-deployments/",
     "https://azure.microsoft.com/en-us/blog/predicting-and-detecting-failures-how-azure-strengthens-reliability-for-mission-critical-workloads/",
+    "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
     "https://azure.microsoft.com/en-us/blog/the-future-of-infrastructure-resiliency-starts-with-modernization/",
     "https://azure.microsoft.com/en-us/blog/the-performance-dividend-optimizing-postgresql-on-azure-directly-in-visual-studio-code/",
     "https://azure.microsoft.com/en-us/blog/what-customers-value-most-in-microsoft-databases-from-reliability-to-ai-readiness/",
@@ -150,6 +154,7 @@
     "https://github.blog/engineering/from-pixels-to-characters-the-engineering-behind-github-copilot-clis-animated-ascii-banner/",
     "https://github.blog/engineering/infrastructure/when-protections-outlive-their-purpose-a-lesson-on-managing-defense-systems-at-scale/",
     "https://grafana.com/blog/-grafana-s-big-tent-podcast-anthropic-on-agentic-coding-observability-and-the-future-of-software-engineering/",
+    "https://grafana.com/blog/2027-observability-trends-and-predictions-from-grafana-labs/",
     "https://grafana.com/blog/a-new-allowlists-design-for-grafana-cloud-ip-addresses-what-you-need-to-know/",
     "https://grafana.com/blog/agent-observability-faq-understand-the-value-of-monitoring-evaluating-and-improving-your-ai-agents/",
     "https://grafana.com/blog/ai-observability-for-agents-in-grafana-cloud/",
@@ -377,6 +382,7 @@
     "https://www.docker.com/blog/what-are-hardened-images/",
     "https://www.docker.com/blog/what-is-ai-governance/",
     "https://www.docker.com/blog/what-is-software-supply-chain-security/",
+    "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
     "https://www.hashicorp.com/blog/5-lessons-from-banking-finance-why-we-need-zero-trust-secrets-management",
     "https://www.hashicorp.com/blog/discover-govern-and-scale-azure-infrastructure-in-the-ai-era",
     "https://www.hashicorp.com/blog/hcp-terraform-adds-project-level-run-tasks",
@@ -599,7 +605,6 @@
   "meta": {
     "topic_hashes": {
       "0b23127522d4": "2026-12-07T13:03:28.150432+00:00",
-      "65b780ddd913": "2026-12-05T11:46:00.108180+00:00",
       "42a690752cc1": "2026-12-09T16:21:53.990012+00:00",
       "2e42ad4d3159": "2026-12-09T16:21:53.990057+00:00",
       "4e26a75ab711": "2026-12-09T16:21:53.990078+00:00",
@@ -625,10 +630,16 @@
       "df9caaca02a3": "2026-12-17T09:34:55.048543+00:00",
       "ba6fa8cd1ea1": "2026-12-17T09:34:55.048558+00:00",
       "fe1166ff7b59": "2026-12-17T09:34:55.048589+00:00",
-      "59389dbaafd0": "2026-12-19T09:02:36.098629+00:00"
+      "59389dbaafd0": "2026-12-19T09:02:36.098629+00:00",
+      "2c8dbcb4f138": "2026-12-21T10:23:41.600572+00:00",
+      "6812d28db850": "2026-12-21T10:23:41.600623+00:00",
+      "13c5053b8177": "2026-12-21T10:23:41.600643+00:00",
+      "898f6a21bcc8": "2026-12-21T10:23:41.600657+00:00",
+      "dfb814c00ab9": "2026-12-21T10:23:41.600673+00:00",
+      "2acc2d967042": "2026-12-21T10:23:41.600689+00:00"
     },
-    "last_post_id": "urn:li:share:7539978480441221120",
-    "last_posted_at_utc": "2026-12-19T09:02:36.098669+00:00",
-    "last_format": "career_advice"
+    "last_post_id": "urn:li:share:7540723661427695616",
+    "last_posted_at_utc": "2026-12-21T10:23:41.600699+00:00",
+    "last_format": "digest"
   }
 }
