@@ -1,12 +1,12 @@
 {
-  "total_posts": 264,
+  "total_posts": 265,
   "posts_today": 1,
-  "last_post_date": "2026-12-23",
+  "last_post_date": "2026-12-25",
   "formats_used": {
     "case_study": 10,
     "deep_dive": 5,
     "lessons": 10,
-    "digest": 119,
+    "digest": 120,
     "lessons_learned": 13,
     "technical_deep_dives": 16,
     "industry_predictions": 28,
@@ -15,7 +15,7 @@
     "ai_and_automation": 16
   },
   "sources_used": {
-    "www.infoq.com": 140,
+    "www.infoq.com": 143,
     "kubernetes.io": 31,
     "www.docker.com": 25,
     "krebsonsecurity.com": 7,
@@ -23,12 +23,12 @@
     "blog.newrelic.com": 10,
     "engineering.fb.com": 12,
     "blog.google": 5,
-    "blog.checkpoint.com": 27,
+    "blog.checkpoint.com": 28,
     "www.crowdstrike.com": 20,
     "blog.qualys.com": 4,
     "aws.amazon.com": 40,
     "www.cncf.io": 60,
-    "blog.rapid7.com": 26,
+    "blog.rapid7.com": 28,
     "feeds.feedburner.com": 8,
     "www.mend.io": 2,
     "unit42.paloaltonetworks.com": 7,
@@ -306,14 +306,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-04-03",
-      "time": "2026-04-03T05:02:46.400381+00:00",
-      "format": "controversial_takes",
-      "sources": [
-        "growth_plan"
-      ]
-    },
     {
       "date": "2026-04-03",
       "time": "2026-04-03T12:57:35.974273+00:00",
@@ -1201,13 +1193,28 @@
       "sources": [
         "growth_plan"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "time": "2026-12-25T10:10:59.371476+00:00",
+      "format": "digest",
+      "sources": [
+        "blog.rapid7.com",
+        "www.infoq.com",
+        "blog.rapid7.com",
+        "www.infoq.com",
+        "blog.checkpoint.com",
+        "www.infoq.com"
+      ]
     }
   ],
-  "posts_created": 237,
-  "last_post_content": "Many engineers remain skeptical about infrastructure as code is failing most teams. The data tells a different story:\n\nKey insights on infrastructure as code is failing most teams:\n\n\u2022 Bold statement that challenges conventional wisdom\n\u2022 3 supporting arguments with real examples\n\u2022 Acknowledge the counterargument\n\u2022 Personal story illustrating the point\n\nAgree or disagree? Share your perspective in the comments.\n\n#mlops #artificialintelligence #llmops #genai #sre",
-  "last_post_format": "controversial_takes",
+  "posts_created": 238,
+  "last_post_content": "\ud83e\udde0 Leadership lessons from the field.\nPlatform architects surface actionable insights for resilient systems.\n\n\ud83d\udccc SECURITY SIGNALS:\n\n1\ufe0f\u20e3 INSIDE AN ARTEX OPERATOR WORKFLOW: HOW AUTOMATION SCALES CREDENTIAL THEFT AND FOLLOW-ON ACCESS\n\nUpdate (December 23, 2026): Security Joes has published independent research into an exposed ARTEX operation that overlaps significantly with the findings below, including the...\n\n\ud83d\udca1 KEY INSIGHT: Automated vulnerability scanning in CI/CD reduces the window of exposure for known vulnerabilities\n\ud83d\udd17 Read more: https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access\n\n2\ufe0f\u20e3 HASHICORP CONNECTS TERRAFORM AND IBM CONCERT TO TURN INFRASTRUCTURE RISK INSIGHTS INTO ACTION\n\nHashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediation By Craig Risi\n\n\ud83d\udca1 KEY INSIGHT: Integrated security practices deliver more consistent protection than perimeter-only approaches\n\ud83d\udd17 Read more: https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\n\n3\ufe0f\u20e3 CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: CLOUD INVENTORY / SCANWORKX / MULTIPLE CVES\n\nOverview While performing continuous red-teaming exercises through Vector Command , Rapid7 Intelligence discovered three vulnerabilities in the ScanWorkX software: an...\n\n\ud83d\udca1 KEY INSIGHT: Cloud-native design patterns require genuine architectural commitment to deliver their expected benefits\n\ud83d\udd17 Read more: https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx\n\n\ud83d\udcac WHAT DID WE MISS?\n\n#DevOps #Cloud #SRE #Platform #Security #Kubernetes #Engineering\n\n\u2753 WHAT DID WE MISS?",
+  "last_post_format": "digest",
   "last_post_sources": [
-    "growth_plan"
+    "blog.checkpoint.com",
+    "blog.rapid7.com",
+    "www.infoq.com"
   ],
-  "last_post_timestamp": "2026-12-23T09:50:05.538990+00:00"
+  "last_post_timestamp": "2026-12-25T10:10:59.372717+00:00"
 }

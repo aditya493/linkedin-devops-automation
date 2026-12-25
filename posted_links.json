@@ -114,6 +114,7 @@
     "https://blog.checkpoint.com/securing-user-and-access/clickfix-the-attack-that-turns-users-into-their-own-attackers/",
     "https://blog.checkpoint.com/security/check-point-research-observed-mass-exploitation-attempts-of-nemesiis-cve-2026-142748/",
     "https://blog.checkpoint.com/security/http2shell-the-brotli-vulnerability-that-extends-beyond-node-js/",
+    "https://blog.checkpoint.com/security/ransomware-as-a-business-model-inside-the-cybercrime-economy/",
     "https://blog.checkpoint.com/security/when-the-cloud-changes-by-the-minute-shouldnt-your-security-policy-too/",
     "https://blog.checkpoint.com/security/why-exposure-management-is-becoming-a-security-imperative/",
     "https://blog.cloudflare.com/acme-path-vulnerability/",
@@ -510,6 +511,8 @@
     "https://www.infoq.com/news/2026/10/open-source-ai-security/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "https://www.infoq.com/news/2026/11/culture-kubernetes-bank/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "https://www.infoq.com/podcasts/2025-year-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "https://www.infoq.com/podcasts/ai-driven-development/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "https://www.infoq.com/podcasts/code-leadership-balance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -529,6 +532,7 @@
     "https://www.infoq.com/presentations/llm-ai-africa/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "https://www.infoq.com/presentations/managing-async-apis/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "https://www.infoq.com/presentations/one-testing-environment/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "https://www.infoq.com/presentations/patterns-organizational-change/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "https://www.infoq.com/presentations/scale-llm-agents-production-ray/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "https://www.infoq.com/presentations/service-level-prioritized-load-shedding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -571,6 +575,7 @@
     "https://www.rapid7.com/blog/post/em-patch-tuesday-january-2026",
     "https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter",
     "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
+    "https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access",
     "https://www.rapid7.com/blog/post/it-2026-cybersecurity-predictions-wrong-or-right",
     "https://www.rapid7.com/blog/post/it-experts-video-series-ai-compliance-force-new-security-operating-models",
     "https://www.rapid7.com/blog/post/it-icymi-rapid7-experts-on-experts-season-one-roundup",
@@ -587,6 +592,7 @@
     "https://www.rapid7.com/blog/post/tr-beyond-devices-exploring-new-security-risks-interconnected-iot-ces-2026",
     "https://www.rapid7.com/blog/post/tr-chrysalis-backdoor-dive-into-lotus-blossoms-toolkit",
     "https://www.rapid7.com/blog/post/tr-chrysalis-notepad-supply-chain-risk-next-steps",
+    "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
     "https://www.rapid7.com/blog/post/ve-patch-tuesday-windows-backwards-compatibility-challenge",
     "https://www.sonarsource.com/blog/ai-coding-trust-gap/",
     "https://www.sonarsource.com/blog/cli-vs-ide/",
@@ -604,12 +610,6 @@
   ],
   "meta": {
     "topic_hashes": {
-      "42a690752cc1": "2026-12-09T16:21:53.990012+00:00",
-      "2e42ad4d3159": "2026-12-09T16:21:53.990057+00:00",
-      "4e26a75ab711": "2026-12-09T16:21:53.990078+00:00",
-      "08621f37c86a": "2026-12-09T16:21:53.990106+00:00",
-      "8db3076bf4bd": "2026-12-09T16:21:53.990141+00:00",
-      "067a7d8fa4f0": "2026-12-09T16:21:53.990173+00:00",
       "575eeb034538": "2026-12-11T19:18:14.782948+00:00",
       "5179b3143d69": "2026-12-11T19:18:14.783012+00:00",
       "2e6de52df970": "2026-12-11T19:18:14.783030+00:00",
@@ -636,10 +636,16 @@
       "898f6a21bcc8": "2026-12-21T10:23:41.600657+00:00",
       "dfb814c00ab9": "2026-12-21T10:23:41.600673+00:00",
       "2acc2d967042": "2026-12-21T10:23:41.600689+00:00",
-      "df29f5268451": "2026-12-23T09:50:05.536740+00:00"
+      "df29f5268451": "2026-12-23T09:50:05.536740+00:00",
+      "8c5488dcc21a": "2026-12-25T10:10:59.369681+00:00",
+      "59b993c0a625": "2026-12-25T10:10:59.369757+00:00",
+      "2cd2ae6f2903": "2026-12-25T10:10:59.369791+00:00",
+      "ac0230396c57": "2026-12-25T10:10:59.369819+00:00",
+      "a97899a0164e": "2026-12-25T10:10:59.369837+00:00",
+      "961a25172799": "2026-12-25T10:10:59.369855+00:00"
     },
-    "last_post_id": "urn:li:share:7541439983425904640",
-    "last_posted_at_utc": "2026-12-23T09:50:05.536783+00:00",
-    "last_format": "controversial_takes"
+    "last_post_id": "urn:li:share:7542170018004996096",
+    "last_posted_at_utc": "2026-12-25T10:10:59.369866+00:00",
+    "last_format": "digest"
   }
 }
