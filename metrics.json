@@ -1,12 +1,12 @@
 {
-  "total_posts": 265,
+  "total_posts": 266,
   "posts_today": 1,
-  "last_post_date": "2026-12-25",
+  "last_post_date": "2026-12-27",
   "formats_used": {
     "case_study": 10,
     "deep_dive": 5,
     "lessons": 10,
-    "digest": 120,
+    "digest": 121,
     "lessons_learned": 13,
     "technical_deep_dives": 16,
     "industry_predictions": 28,
@@ -16,7 +16,7 @@
   },
   "sources_used": {
     "www.infoq.com": 143,
-    "kubernetes.io": 31,
+    "kubernetes.io": 32,
     "www.docker.com": 25,
     "krebsonsecurity.com": 7,
     "blog.pagerduty.com": 1,
@@ -27,7 +27,7 @@
     "www.crowdstrike.com": 20,
     "blog.qualys.com": 4,
     "aws.amazon.com": 40,
-    "www.cncf.io": 60,
+    "www.cncf.io": 64,
     "blog.rapid7.com": 28,
     "feeds.feedburner.com": 8,
     "www.mend.io": 2,
@@ -51,7 +51,8 @@
     "blog.cloudflare.com": 3,
     "dropbox.tech": 1,
     "blog.uptimerobot.com": 1,
-    "grafana.com": 39
+    "grafana.com": 39,
+    "eng.lyft.com": 1
   },
   "errors": [
     {
@@ -306,14 +307,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-04-03",
-      "time": "2026-04-03T12:57:35.974273+00:00",
-      "format": "controversial_takes",
-      "sources": [
-        "growth_plan"
-      ]
-    },
     {
       "date": "2026-04-04",
       "time": "2026-04-04T05:52:38.729030+00:00",
@@ -1206,15 +1199,28 @@
         "blog.checkpoint.com",
         "www.infoq.com"
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "2026-12-27T10:03:08.697457+00:00",
+      "format": "digest",
+      "sources": [
+        "kubernetes.io",
+        "www.cncf.io",
+        "www.cncf.io",
+        "eng.lyft.com",
+        "www.cncf.io",
+        "www.cncf.io"
+      ]
     }
   ],
-  "posts_created": 238,
-  "last_post_content": "\ud83e\udde0 Leadership lessons from the field.\nPlatform architects surface actionable insights for resilient systems.\n\n\ud83d\udccc SECURITY SIGNALS:\n\n1\ufe0f\u20e3 INSIDE AN ARTEX OPERATOR WORKFLOW: HOW AUTOMATION SCALES CREDENTIAL THEFT AND FOLLOW-ON ACCESS\n\nUpdate (December 23, 2026): Security Joes has published independent research into an exposed ARTEX operation that overlaps significantly with the findings below, including the...\n\n\ud83d\udca1 KEY INSIGHT: Automated vulnerability scanning in CI/CD reduces the window of exposure for known vulnerabilities\n\ud83d\udd17 Read more: https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access\n\n2\ufe0f\u20e3 HASHICORP CONNECTS TERRAFORM AND IBM CONCERT TO TURN INFRASTRUCTURE RISK INSIGHTS INTO ACTION\n\nHashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediation By Craig Risi\n\n\ud83d\udca1 KEY INSIGHT: Integrated security practices deliver more consistent protection than perimeter-only approaches\n\ud83d\udd17 Read more: https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\n\n3\ufe0f\u20e3 CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: CLOUD INVENTORY / SCANWORKX / MULTIPLE CVES\n\nOverview While performing continuous red-teaming exercises through Vector Command , Rapid7 Intelligence discovered three vulnerabilities in the ScanWorkX software: an...\n\n\ud83d\udca1 KEY INSIGHT: Cloud-native design patterns require genuine architectural commitment to deliver their expected benefits\n\ud83d\udd17 Read more: https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx\n\n\ud83d\udcac WHAT DID WE MISS?\n\n#DevOps #Cloud #SRE #Platform #Security #Kubernetes #Engineering\n\n\u2753 WHAT DID WE MISS?",
+  "posts_created": 239,
+  "last_post_content": "\ud83e\udde9 Architecture patterns for scale and resilience.\nTech strategists decode the next wave of transformation.\n\n\ud83d\udccc THIS WEEK'S STANDOUTS:\n\n1\ufe0f\u20e3 KUBERNETES V1.38: PER-POD PID LIMITS IN ALPHA\n\nKubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available...\n\n\ud83d\udca1 KEY INSIGHT: GitOps-driven container orchestration provides auditability and rollback capability for all infrastructure changes\n\ud83d\udd17 Read more: https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/\n\n2\ufe0f\u20e3 REMEDIATING CVES ACROSS THE STACK\n\nBack-to-back CVE announcements bring a stack of work: identify affected components, test the fixes, track upstream releases, and get patches into production.\n\n\ud83d\udca1 KEY INSIGHT: Continuous delivery practices reduce batch size and lower the risk of each individual deployment\n\ud83d\udd17 Read more: https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/\n\n3\ufe0f\u20e3 WHEN CAN YOU RETIRE A SIGNING ALGORITHM?\n\nA path to cryptoagility with SPIRE If you maintain a software library, you probably know when you last shipped a security fix.\n\n\ud83d\udca1 KEY INSIGHT: Integrated security practices deliver more consistent protection than perimeter-only approaches\n\ud83d\udd17 Read more: https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/\n\n\ud83d\udcac WHICH ONE CAUGHT YOUR ATTENTION?\n\n#Infrastructure #DevOps #Security #CloudNative #Kubernetes #Engineering #DevSecOps\n\n\u2753 WHICH TREND RESONATES MOST WITH YOUR TEAM?",
   "last_post_format": "digest",
   "last_post_sources": [
-    "blog.checkpoint.com",
-    "blog.rapid7.com",
-    "www.infoq.com"
+    "www.cncf.io",
+    "kubernetes.io",
+    "eng.lyft.com"
   ],
-  "last_post_timestamp": "2026-12-25T10:10:59.372717+00:00"
+  "last_post_timestamp": "2026-12-27T10:03:08.698657+00:00"
 }

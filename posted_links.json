@@ -137,6 +137,7 @@
     "https://blog.qualys.com/category/vulnerabilities-threat-research",
     "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/",
     "https://dropbox.tech/machine-learning/vp-josh-clemm-knowledge-graphs-mcp-and-dspy-dash",
+    "https://eng.lyft.com/why-causality-is-hard-in-a-two-sided-market-aired-jun-13-2023-bf18dbdda78b?source=rss----25cd379abb8---4",
     "https://engineering.atspotify.com/2026/1/congratulations-to-the-recipients-of-the-2025-spotify-foss-fund/",
     "https://engineering.atspotify.com/2026/1/why-we-use-separate-tech-stacks-for-personalization-and-experimentation/",
     "https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint/",
@@ -229,6 +230,7 @@
     "https://kubernetes.io/blog/2026/09/15/kubernetes-v1-37-pod-level-resource-managers-beta/",
     "https://kubernetes.io/blog/2026/09/16/kubernetes-v1-37-hardening-container-storage/",
     "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+    "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
     "https://martinfowler.com/articles/2025-music.html",
     "https://martinfowler.com/articles/convo-what-how.html",
     "https://martinfowler.com/articles/data-product-platform-nav.html",
@@ -339,6 +341,10 @@
     "https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next/",
     "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
     "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/",
+    "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/",
+    "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/",
+    "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
+    "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
     "https://www.crowdstrike.com/en-us/blog/ai-tool-poisoning/",
     "https://www.crowdstrike.com/en-us/blog/architecture-of-agentic-defense-inside-the-falcon-platform/",
     "https://www.crowdstrike.com/en-us/blog/built-for-scale-powered-by-ai-innovation-driving-falcon-exposure-management/",
@@ -610,12 +616,6 @@
   ],
   "meta": {
     "topic_hashes": {
-      "575eeb034538": "2026-12-11T19:18:14.782948+00:00",
-      "5179b3143d69": "2026-12-11T19:18:14.783012+00:00",
-      "2e6de52df970": "2026-12-11T19:18:14.783030+00:00",
-      "b415b39f4141": "2026-12-11T19:18:14.783044+00:00",
-      "88704e2aed45": "2026-12-11T19:18:14.783058+00:00",
-      "274ea9af8d73": "2026-12-11T19:18:14.783074+00:00",
       "23f6548ee87c": "2026-12-13T17:21:55.315764+00:00",
       "ac536bd8b16e": "2026-12-15T22:56:06.565512+00:00",
       "820df34d534a": "2026-12-15T22:56:06.565549+00:00",
@@ -642,10 +642,16 @@
       "2cd2ae6f2903": "2026-12-25T10:10:59.369791+00:00",
       "ac0230396c57": "2026-12-25T10:10:59.369819+00:00",
       "a97899a0164e": "2026-12-25T10:10:59.369837+00:00",
-      "961a25172799": "2026-12-25T10:10:59.369855+00:00"
+      "961a25172799": "2026-12-25T10:10:59.369855+00:00",
+      "f4345f3da38e": "2026-12-27T10:03:08.695934+00:00",
+      "7e39ba385b45": "2026-12-27T10:03:08.696016+00:00",
+      "812434e3bd1d": "2026-12-27T10:03:08.696055+00:00",
+      "2e54dd578e0b": "2026-12-27T10:03:08.696094+00:00",
+      "67da0220309f": "2026-12-27T10:03:08.696132+00:00",
+      "f27b3d5f614e": "2026-12-27T10:03:08.696177+00:00"
     },
-    "last_post_id": "urn:li:share:7542170018004996096",
-    "last_posted_at_utc": "2026-12-25T10:10:59.369866+00:00",
+    "last_post_id": "urn:li:share:7542892819250860032",
+    "last_posted_at_utc": "2026-12-27T10:03:08.696204+00:00",
     "last_format": "digest"
   }
 }
