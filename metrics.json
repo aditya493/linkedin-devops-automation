@@ -1,7 +1,7 @@
 {
-  "total_posts": 266,
+  "total_posts": 267,
   "posts_today": 1,
-  "last_post_date": "2026-12-27",
+  "last_post_date": "2026-12-29",
   "formats_used": {
     "case_study": 10,
     "deep_dive": 5,
@@ -11,7 +11,7 @@
     "technical_deep_dives": 16,
     "industry_predictions": 28,
     "career_advice": 30,
-    "controversial_takes": 17,
+    "controversial_takes": 18,
     "ai_and_automation": 16
   },
   "sources_used": {
@@ -33,7 +33,7 @@
     "www.mend.io": 2,
     "unit42.paloaltonetworks.com": 7,
     "www.hashicorp.com": 19,
-    "growth_plan": 129,
+    "growth_plan": 130,
     "snyk.io": 9,
     "netflixtechblog.medium.com": 9,
     "about.gitlab.com": 36,
@@ -307,14 +307,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-04-04",
-      "time": "2026-04-04T05:52:38.729030+00:00",
-      "format": "career_advice",
-      "sources": [
-        "growth_plan"
-      ]
-    },
     {
       "date": "2026-04-04",
       "time": "2026-04-04T11:53:36.733403+00:00",
@@ -1212,15 +1204,21 @@
         "www.cncf.io",
         "www.cncf.io"
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "2026-12-29T10:44:16.753884+00:00",
+      "format": "controversial_takes",
+      "sources": [
+        "growth_plan"
+      ]
     }
   ],
-  "posts_created": 239,
-  "last_post_content": "\ud83e\udde9 Architecture patterns for scale and resilience.\nTech strategists decode the next wave of transformation.\n\n\ud83d\udccc THIS WEEK'S STANDOUTS:\n\n1\ufe0f\u20e3 KUBERNETES V1.38: PER-POD PID LIMITS IN ALPHA\n\nKubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available...\n\n\ud83d\udca1 KEY INSIGHT: GitOps-driven container orchestration provides auditability and rollback capability for all infrastructure changes\n\ud83d\udd17 Read more: https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/\n\n2\ufe0f\u20e3 REMEDIATING CVES ACROSS THE STACK\n\nBack-to-back CVE announcements bring a stack of work: identify affected components, test the fixes, track upstream releases, and get patches into production.\n\n\ud83d\udca1 KEY INSIGHT: Continuous delivery practices reduce batch size and lower the risk of each individual deployment\n\ud83d\udd17 Read more: https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/\n\n3\ufe0f\u20e3 WHEN CAN YOU RETIRE A SIGNING ALGORITHM?\n\nA path to cryptoagility with SPIRE If you maintain a software library, you probably know when you last shipped a security fix.\n\n\ud83d\udca1 KEY INSIGHT: Integrated security practices deliver more consistent protection than perimeter-only approaches\n\ud83d\udd17 Read more: https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/\n\n\ud83d\udcac WHICH ONE CAUGHT YOUR ATTENTION?\n\n#Infrastructure #DevOps #Security #CloudNative #Kubernetes #Engineering #DevSecOps\n\n\u2753 WHICH TREND RESONATES MOST WITH YOUR TEAM?",
-  "last_post_format": "digest",
+  "posts_created": 240,
+  "last_post_content": "DevOps culture transformation shows what works. Let's break this down.\n\nAfter analyzing 5 years of DevOps data, here's the truth about why most companies aren't ready for devops in 2026:\n\nKey insights on why most companies aren't ready for devops in 2026:\n\n\u2022 Bold statement that challenges conventional wisdom\n\u2022 3 supporting arguments with real examples\n\u2022 Acknowledge the counterargument\n\u2022 Personal story illustrating the point\n\nChallenge this thinking - what's missing here?\n\n#sre #finops #microservices #cloudengineering #infrastructure",
+  "last_post_format": "controversial_takes",
   "last_post_sources": [
-    "www.cncf.io",
-    "kubernetes.io",
-    "eng.lyft.com"
+    "growth_plan"
   ],
-  "last_post_timestamp": "2026-12-27T10:03:08.698657+00:00"
+  "last_post_timestamp": "2026-12-29T10:44:16.755081+00:00"
 }
