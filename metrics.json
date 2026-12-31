@@ -1,7 +1,7 @@
 {
-  "total_posts": 267,
+  "total_posts": 268,
   "posts_today": 1,
-  "last_post_date": "2026-12-29",
+  "last_post_date": "2026-12-31",
   "formats_used": {
     "case_study": 10,
     "deep_dive": 5,
@@ -10,7 +10,7 @@
     "lessons_learned": 13,
     "technical_deep_dives": 16,
     "industry_predictions": 28,
-    "career_advice": 30,
+    "career_advice": 31,
     "controversial_takes": 18,
     "ai_and_automation": 16
   },
@@ -33,7 +33,7 @@
     "www.mend.io": 2,
     "unit42.paloaltonetworks.com": 7,
     "www.hashicorp.com": 19,
-    "growth_plan": 130,
+    "growth_plan": 131,
     "snyk.io": 9,
     "netflixtechblog.medium.com": 9,
     "about.gitlab.com": 36,
@@ -307,14 +307,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-04-04",
-      "time": "2026-04-04T11:53:36.733403+00:00",
-      "format": "industry_predictions",
-      "sources": [
-        "growth_plan"
-      ]
-    },
     {
       "date": "2026-04-05",
       "time": "2026-04-05T06:13:57.009510+00:00",
@@ -1212,13 +1204,21 @@
       "sources": [
         "growth_plan"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "2026-12-31T10:32:05.251215+00:00",
+      "format": "career_advice",
+      "sources": [
+        "growth_plan"
+      ]
     }
   ],
-  "posts_created": 240,
-  "last_post_content": "DevOps culture transformation shows what works. Let's break this down.\n\nAfter analyzing 5 years of DevOps data, here's the truth about why most companies aren't ready for devops in 2026:\n\nKey insights on why most companies aren't ready for devops in 2026:\n\n\u2022 Bold statement that challenges conventional wisdom\n\u2022 3 supporting arguments with real examples\n\u2022 Acknowledge the counterargument\n\u2022 Personal story illustrating the point\n\nChallenge this thinking - what's missing here?\n\n#sre #finops #microservices #cloudengineering #infrastructure",
-  "last_post_format": "controversial_takes",
+  "posts_created": 241,
+  "last_post_content": "The hidden cost of the soft skills that matter more than technical expertise that teams often miss:\n\nKey insights on the soft skills that matter more than technical expertise:\n\n\u2022 Career milestone or challenge context\n\u2022 3-5 specific strategies that work\n\u2022 Common mistakes to avoid\n\u2022 Resources for getting started\n\nWhat's the best career advice you've received in tech?\n\n#devops #mlops #sre #cloudengineering #developerexperience",
+  "last_post_format": "career_advice",
   "last_post_sources": [
     "growth_plan"
   ],
-  "last_post_timestamp": "2026-12-29T10:44:16.755081+00:00"
+  "last_post_timestamp": "2026-12-31T10:32:05.251996+00:00"
 }
