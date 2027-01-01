@@ -1,12 +1,12 @@
 {
-  "total_posts": 268,
+  "total_posts": 269,
   "posts_today": 1,
-  "last_post_date": "2026-12-31",
+  "last_post_date": "2027-01-01",
   "formats_used": {
     "case_study": 10,
     "deep_dive": 5,
     "lessons": 10,
-    "digest": 121,
+    "digest": 122,
     "lessons_learned": 13,
     "technical_deep_dives": 16,
     "industry_predictions": 28,
@@ -26,8 +26,8 @@
     "blog.checkpoint.com": 28,
     "www.crowdstrike.com": 20,
     "blog.qualys.com": 4,
-    "aws.amazon.com": 40,
-    "www.cncf.io": 64,
+    "aws.amazon.com": 42,
+    "www.cncf.io": 66,
     "blog.rapid7.com": 28,
     "feeds.feedburner.com": 8,
     "www.mend.io": 2,
@@ -41,7 +41,7 @@
     "www.aquasec.com": 4,
     "azure.microsoft.com": 13,
     "www.sonarsource.com": 5,
-    "blog.gitguardian.com": 6,
+    "blog.gitguardian.com": 8,
     "engineering.atspotify.com": 4,
     "microservices.io": 3,
     "blogs.microsoft.com": 14,
@@ -307,14 +307,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-04-05",
-      "time": "2026-04-05T06:13:57.009510+00:00",
-      "format": "technical_deep_dives",
-      "sources": [
-        "growth_plan"
-      ]
-    },
     {
       "date": "2026-04-05",
       "time": "2026-04-05T11:56:47.522913+00:00",
@@ -1212,13 +1204,28 @@
       "sources": [
         "growth_plan"
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "2027-01-01T10:55:19.824083+00:00",
+      "format": "digest",
+      "sources": [
+        "aws.amazon.com",
+        "aws.amazon.com",
+        "www.cncf.io",
+        "blog.gitguardian.com",
+        "blog.gitguardian.com",
+        "www.cncf.io"
+      ]
     }
   ],
-  "posts_created": 241,
-  "last_post_content": "The hidden cost of the soft skills that matter more than technical expertise that teams often miss:\n\nKey insights on the soft skills that matter more than technical expertise:\n\n\u2022 Career milestone or challenge context\n\u2022 3-5 specific strategies that work\n\u2022 Common mistakes to avoid\n\u2022 Resources for getting started\n\nWhat's the best career advice you've received in tech?\n\n#devops #mlops #sre #cloudengineering #developerexperience",
-  "last_post_format": "career_advice",
+  "posts_created": 242,
+  "last_post_content": "\ud83d\udd17 Collaboration and culture: team wins.\nCloud pioneers highlight key developments for practitioners.\n\n\ud83d\udccc SIGNAL VS NOISE:\n\n1\ufe0f\u20e3 FIX AWS INCIDENTS FROM OPENAI CODEX WITH AWS OPS AGENT\n\nA checkout service on Amazon Elastic Kubernetes Service (Amazon EKS) suddenly can\u2019t reach its orders database on Amazon Relational Database Service (Amazon RDS).\n\n\ud83d\udca1 KEY INSIGHT: MTTR is a leading indicator of operational maturity \u2014 improvements compound over time\n\ud83d\udd17 Read more: https://aws.amazon.com/blogs/mt/fix-aws-incidents-from-openai-codex-with-aws-ops-agent/\n\n2\ufe0f\u20e3 BUILDING A SELF-FIXING PULL REQUEST LOOP WITH AWS OPS AGENT AND KIRO CREW\n\nA self-fixing pull request loop lets a coding agent fix the pull requests that a code reviewer blocks, while a person keeps the final say.\n\n\ud83d\udca1 KEY INSIGHT: Serverless computing changes the operational model and requires a corresponding shift in observability approach\n\ud83d\udd17 Read more: https://aws.amazon.com/blogs/mt/building-a-self-fixing-pull-request-loop-with-aws-ops-agent-and-kiro-crew/\n\n3\ufe0f\u20e3 POLICY AS CODE FOR MULTI-TENANT AI INFERENCE WITH KYVERNO AND THE GATEWAY API\n\nPlatform teams run AI models on shared Kubernetes clusters. With the Gateway API Inference Extension, a team routes traffic to a model the same way it routes traffic to any...\n\n\ud83d\udca1 KEY INSIGHT: Effective cluster management practices significantly reduce the frequency and impact of production issues\n\ud83d\udd17 Read more: https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/\n\n\ud83d\udcac WHAT DID WE MISS?\n\n#Infrastructure #DevOps #Security #CloudNative #Kubernetes #Engineering #DevSecOps\n\n\u2753 WHAT\u2019S YOUR TAKE ON THESE DEVELOPMENTS?",
+  "last_post_format": "digest",
   "last_post_sources": [
-    "growth_plan"
+    "aws.amazon.com",
+    "blog.gitguardian.com",
+    "www.cncf.io"
   ],
-  "last_post_timestamp": "2026-12-31T10:32:05.251996+00:00"
+  "last_post_timestamp": "2027-01-01T10:55:19.825640+00:00"
 }

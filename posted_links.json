@@ -61,6 +61,7 @@
     "https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/",
     "https://aws.amazon.com/blogs/mt/best-practices-for-writing-aws-devops-agent-skills/",
     "https://aws.amazon.com/blogs/mt/build-bespoke-operational-workflows-with-aws-devops-agent-custom-sre-agents/",
+    "https://aws.amazon.com/blogs/mt/building-a-self-fixing-pull-request-loop-with-aws-ops-agent-and-kiro-crew/",
     "https://aws.amazon.com/blogs/mt/building-observability-and-operations-for-humans-and-agents-alike/",
     "https://aws.amazon.com/blogs/mt/cross-region-aws-privatelink-monitoring-with-amazon-cloudwatch-network-synthetic-monitor/",
     "https://aws.amazon.com/blogs/mt/custom-test-templates-validate-resilience-your-way-with-the-next-generation-of-aws-resilience-hub/",
@@ -68,6 +69,7 @@
     "https://aws.amazon.com/blogs/mt/embracing-observability-for-the-ai-era-at-reinvent-2026/",
     "https://aws.amazon.com/blogs/mt/extend-amazon-cloudwatch-beyond-native-connectors-with-cribl-stream/",
     "https://aws.amazon.com/blogs/mt/find-your-logging-gaps-before-they-become-compliance-gaps-with-cloudtrail-data-event-coverage/",
+    "https://aws.amazon.com/blogs/mt/fix-aws-incidents-from-openai-codex-with-aws-ops-agent/",
     "https://aws.amazon.com/blogs/mt/from-2-am-alarm-to-answer-security-triage-with-aws-devops-agent/",
     "https://aws.amazon.com/blogs/mt/from-monolith-to-multi-account-pinterests-aws-organization-transformation-journey/",
     "https://aws.amazon.com/blogs/mt/governing-your-ai-workloads-on-aws-at-scale-operating-model-account-foundation-and-agent-access/",
@@ -122,6 +124,8 @@
     "https://blog.cloudflare.com/serverless-matrix-homeserver-workers/",
     "https://blog.gitguardian.com/boards-focus-on-risks-nhi-governance/",
     "https://blog.gitguardian.com/gitguardian-closes-2025-with-strong-enterprise-momentum-protecting-millions-of-developers-worldwide/",
+    "https://blog.gitguardian.com/github-actions-security-cheat-sheet/",
+    "https://blog.gitguardian.com/how-to-improve-your-docker-containers-security-cheat-sheet/",
     "https://blog.gitguardian.com/moltbot-personal-assistant-goes-viral-and-so-do-your-secrets/",
     "https://blog.gitguardian.com/responding-to-exposed-secrets-an-sres-playbook/",
     "https://blog.gitguardian.com/stop-leaking-api-keys-the-backend-for-frontend-bff-pattern-explained/",
@@ -345,6 +349,8 @@
     "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/",
     "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
     "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
+    "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/",
+    "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/",
     "https://www.crowdstrike.com/en-us/blog/ai-tool-poisoning/",
     "https://www.crowdstrike.com/en-us/blog/architecture-of-agentic-defense-inside-the-falcon-platform/",
     "https://www.crowdstrike.com/en-us/blog/built-for-scale-powered-by-ai-innovation-driving-falcon-exposure-management/",
@@ -637,10 +643,16 @@
       "67da0220309f": "2026-12-27T10:03:08.696132+00:00",
       "f27b3d5f614e": "2026-12-27T10:03:08.696177+00:00",
       "4ca9f0fa28a0": "2026-12-29T10:44:16.752668+00:00",
-      "a40e8e5ef910": "2026-12-31T10:32:05.250131+00:00"
+      "a40e8e5ef910": "2026-12-31T10:32:05.250131+00:00",
+      "cdf9c2f5de61": "2027-01-01T10:55:19.822577+00:00",
+      "2cb72e0592a0": "2027-01-01T10:55:19.822624+00:00",
+      "de851999c389": "2027-01-01T10:55:19.822658+00:00",
+      "96495e9b3e29": "2027-01-01T10:55:19.822694+00:00",
+      "bb0e57ac4c22": "2027-01-01T10:55:19.822724+00:00",
+      "0855c6b983bb": "2027-01-01T10:55:19.822758+00:00"
     },
-    "last_post_id": "urn:li:share:7544349654793220097",
-    "last_posted_at_utc": "2026-12-31T10:32:05.250177+00:00",
-    "last_format": "career_advice"
+    "last_post_id": "urn:li:share:7544717891909382144",
+    "last_posted_at_utc": "2027-01-01T10:55:19.822777+00:00",
+    "last_format": "digest"
   }
 }
